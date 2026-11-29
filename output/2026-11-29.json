@@ -1,0 +1,551 @@
+{
+ "date": "2026-11-29",
+ "mode": "auto",
+ "items": [
+  {
+   "title": "CJ올리브영, ‘2026 올리브영 어워즈’ 공개…12월 올영세일 돌입",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9IaDJzOWl2VEtjNlBNX1pzdnkzcFdsTXluSjNWZUpkNjktWXJoZ1RWaE9QalQtR1QwWjU3SF9HdmZpc21qUndTa3h2RFVFTGNlNjlRaG9SZ2tnTTg3TUtHX0pzOUl0QQ?oc=5",
+   "source": "마이데일리",
+   "lang": "ko",
+   "published": 1795920409
+  },
+  {
+   "title": "K-Beauty Exports Quadruple, 70 Billion Won Exporters Surge",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcUo2c0lDajlCZ3NseW1yUFBRS3VtSVp3YWd4aHcxem9hdFh1dmpRQXotRi1icDYwWlpLME5SOC0yTG9XakxCcEJCTm5rYkloUG91dW5LWWFNQnFCMDRCNG1VLUpyUS1CTUJPX1VMaGhEWW5WeVM4WXhJQ0RvbXZMallDaWMyanhVOEFGVTJ3?oc=5",
+   "source": "조선일보",
+   "lang": "en",
+   "published": 1795920364
+  },
+  {
+   "title": "K뷰티 수출 10년… 700억원 이상 판 기업 8곳서 31곳으로",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTjNMNE85VnNCSTV2UlJJYnR1SGRrYy1LdlZUTVBaajBGM1dOSk5IQzQ4Qnl5ZDh6WXc0YklsemQxWGFIanA1THZNTXpzUnVNOVpTaERmbmw0bldfc0ZYRm1HWkJ5X3Rvel9YWXc3UTVBMUR2VmFPREdtaTlYWnVFT1NHWkVUcEtaNnZuTUpR?oc=5",
+   "source": "조선일보",
+   "lang": "ko",
+   "published": 1795920060
+  },
+  {
+   "title": "쿠팡 알럭스, 새 모델로 ‘올데이 프로젝트’ 발탁",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBzcXkzVkZCMDEwanFWWUpCU3pGNXhGZzlYQkZ5REI1dXBJanhudVVyeWhPRWJPZEVaMmw3YkZIR2FQa3RCRERHdjBZamd1cHFaQ2fSAVNBVV95cUxOTExscFloTVFyeVJvd3NHRlliMVpUX3M1LWRBdk10RHJXOWp6eEZQQXFZaFFqd1ZPdGFUNkNIRXpvV0stVGlhZ2RLYnR5N3NJT3pqQQ?oc=5",
+   "source": "서울경제",
+   "lang": "ko",
+   "published": 1795918946
+  },
+  {
+   "title": "K뷰티 수출 저변 확대…5000만달러 이상 수출기업 4배 늘어",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9VMFhzX3JKakZheHlVZ3gyMnNydUU4OEo5a0lqSmxCd3dKSFJRZXMta2NOT1VRQm1UVEo5aHBpVFhnSDhXdWFvLUhQVVc0SXlpUUJSUlFoa2RqdENkTWVTQTJkckE?oc=5",
+   "source": "서울경제TV",
+   "lang": "ko",
+   "published": 1795918813
+  },
+  {
+   "title": "수출기업 늘고 시장 다변화…K-뷰티 성장판 넓어졌다 : 기업·산업",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBxcHg2UWZNb2hkMGdnanc0NjlhM1ByU01XY2NqQ3dscTNXVzJTdVE1RjZSeDZ3RUFKU0Y2N3J1LUxTUlN4UXA3SWE3aw?oc=5",
+   "source": "재경일보",
+   "lang": "ko",
+   "published": 1795918446
+  },
+  {
+   "title": "5000만＄ 수출 K뷰티 기업 10년새 4배…톱 50 중 12곳이 신규",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE40eVBWeDg1cW5zUF9GSFpBSDdfOGMyLUVBaXBmS1hKRU8tRGdoVjFJV2ZMWFNXZUJTak9yLXlTNUE0clZSYUdZTm9SVFdOYnJ1WndtNlVlWDQwZVRqNi1oYVR5clE?oc=5",
+   "source": "뉴스1",
+   "lang": "ko",
+   "published": 1795918128
+  },
+  {
+   "title": "‘5000만달러 이상’ 화장품 수출기업 10년 새 4배 늘었다",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQXVWcS16TGFub3FCQm5GbHVQaUlDdWVQM2dDSEFWeUxUTHRMbnF2STZjWGIxT0IxS3g0MUp1RGMyTjNJc3dBWXRNVkF2cXI0bHA2ZDk0RHNxQWZ0MGlkTmRudHVtaTVPUkUtRjRFX2l5ODVmM251czBHaGxCQWR4QQ?oc=5",
+   "source": "이데일리",
+   "lang": "ko",
+   "published": 1795917611
+  },
+  {
+   "title": "K-뷰티 5천만달러 이상 수출기업 10년 새 4배로 늘어",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5lLTE5RHJNdkp1TEEzWXBVcGtrSXEwSGNHYUV1SDExeEk4Y08zWmhCSGo5b2t0UDBKRXYySjd5R25sTlNtTlQ0VWtEN3dzdFJtNWc?oc=5",
+   "source": "매일경제 마켓",
+   "lang": "ko",
+   "published": 1795917601
+  },
+  {
+   "title": "K-뷰티 수출 지형 변화…연 5000만 달러 이상 수출기업 10년 새 4배",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvVmlqY204MVNtTlYwTldjdjBTMWxnV1Z4TnFrdzZXRnlBeGxWU3ZSMzl2SjlVZ1dfRGhBS0YtMk5jVkZtRnlnbkZiOW5LSzUzZkhWMlUtOGFuaTZMYUhkSDVDR242UGxVUEE?oc=5",
+   "source": "월요신문",
+   "lang": "ko",
+   "published": 1795917600
+  },
+  {
+   "title": "K뷰티 수출기업 10년 새 급증…5000만달러 이상 기업 4배로",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BR0c1YnJRSEE0anlVb2pwVWZWTHBoeFVEZjEtUHRkTWdOeEhIbzc2WVdqNkhtYXF1YURrVVFHOFVIQ0NtYi0telh6azBBaHdQcHBxYlBUZlZlQdIBWEFVX3lxTE1xdDdfXzE1REI3VlRBTjByZXMyYk1BUng3N0dYV0k2d21pZGNLQ3JheTU0SlpQY3lWejlEeDZWQ3pmekpVWWdHaG5EYmpUTjItRVB5bzdMcTA?oc=5",
+   "source": "아주경제",
+   "lang": "ko",
+   "published": 1795917600
+  },
+  {
+   "title": "K-뷰티 '쑥'…연 5000만달러 이상 수출기업 10년 새 3.9배",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9VTTNiMjBFVWJzOExNYy16Nk90RTd6MmZlVWQwUm0zMHFMVG9ockp1VE5Sd1FPRWlKR3NNWHYwLUpONkxZLVB2dHl5SE92SXI3a3RFamZzYlY3eWozQVprU1FPVG5GM3c0ZEhQUFVMTdIBc0FVX3lxTFBuLTIxT2JaN3JGc25XZER3WVFQMTZUaGRyelhhRTZIamNiWFR1RERqWll5WVVoZXp1R2dLNHpuUjRyY25RLWZhSmhwQ3FtdnFPMmRfSERnREJJdEZHVlJ6Nml3b3VjY3RpbXBrY3QxMkNIbW8?oc=5",
+   "source": "뉴스웍스",
+   "lang": "ko",
+   "published": 1795917600
+  },
+  {
+   "title": "K뷰티 수출 지형 바뀐다…5000만달러 이상 수출기업 10년 새 4배",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9RczBkb2lxQjcyVy1PTXo3aWNLcTk5akwzbUtYcS16TEt3LUQ5UE1adTJiZlkyMkdlSXZRS2ljS01LZGxJdFdTMi1uY2NzejR3aHdKNw?oc=5",
+   "source": "이투데이",
+   "lang": "ko",
+   "published": 1795917600
+  },
+  {
+   "title": "K뷰티 수출 판도 바뀐다…5000만弗 수출기업 10년새 4배",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE94NmFhbXBRcWFHYWhxQU9qOWQ1SkNxSVVJY25uUVFHVzluaGdNb3BMTUl1NHZ3MnNLYWRfd2JWVDNydkVVVzJoZHcySWhfazBEdURNdkxCQndNUQ?oc=5",
+   "source": "파이낸셜뉴스",
+   "lang": "ko",
+   "published": 1795917600
+  },
+  {
+   "title": "K-뷰티 수출기업 커졌다…5000만 달러 이상 수출 10년 새 4배",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNczQ0R2wwSUdiU2pNZ0x4U0RPUjQyajNqZmlieDhOSmVkRU1tS0RBRlp2TkdRNy1jMmZRRnFlano4R0hnR0lFWnBEOWFUTWdMWWxyQUM0bHVFcDBUa1FUVU1CR0JyZ19pdV9XanpkM2pwb3NfQ2FjSjNDMkJqVW52SVYzNm9vREtwVXNMRm9wMWR1ZFNtb3ozQVJWVDM4em1TLVZzeHdaT3hYaEVZS2dBQ0JybUQ5V0dxWndET1VIOXdSaXdJR1FmUHhmV0dPajNkTTNGMVpGdTJiV3NEeVl4ZTQ3VjdFdUlkZkdjZ0N3?oc=5",
+   "source": "데일리안",
+   "lang": "ko",
+   "published": 1795917600
+  },
+  {
+   "title": "[AI서머리] 드림어스컴퍼니, 하이브 시즌그리팅 팝업‧K-뷰티 5천만불 수출기업 10년새 4배",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5SaFFSZ2lQMlE2dDBySHRWSTlKMnJSWEYyaHFRMy02VkZuQi1fLWRsczdRZGZRRzN1M3ZGNTFuZWNZQ0xoQUw5ak9tNVh1cGV5a1BGc2hwQQ?oc=5",
+   "source": "스타트업레시피",
+   "lang": "ko",
+   "published": 1795917600
+  },
+  {
+   "title": "[기업기상도] 햇살 맞아 포근한 기업 vs 칼바람에 추운 기업",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5NTmU4R2M3Qjl4RDU5V2F0eU9FU3gtcWN6ejJxQS03Uk5tTEV2eUU3a2tVdWRRbktGQ25Tajc0ZmxIQjBDSnRyWC0weS0tRW9hbDltM2xzTl9fQQ?oc=5",
+   "source": "연합뉴스TV",
+   "lang": "ko",
+   "published": 1795917600
+  },
+  {
+   "title": "방한 외국인 2000만 시대…내수시장도 ‘글로벌화’ 된다",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8zd0ZtbTJYZV9aTVlmZy13Wkp6ZjhVZFhtYWc3Q25YcW9kZnA4TmFmQ3pJYmhralFHemVyc1E0UW5iNlM0ZzZtOWtjWWtacXJXdlpEQXZjQVVPUjBYMjZFN1BWSQ?oc=5",
+   "source": "에너지경제신문",
+   "lang": "ko",
+   "published": 1795917600
+  },
+  {
+   "title": "K-beauty Export Landscape Shifts... Number of Companies Exporting $50 Million Quadruples in 10 Years",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB6alY0emZfUHNBejRvWHBuN2VHYk5qVnBHQTI4ekQtdUQ4UzNlQ3BVem9YajNQLThDUnpsRWpKUkxzek52cDBSV0NGZUlkdDBDd1h5OU1QR1E?oc=5",
+   "source": "파이낸셜뉴스",
+   "lang": "en",
+   "published": 1795917600
+  },
+  {
+   "title": "50 Hottest Gifts Everyone Wants on Their 2026 Wishlist",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVThhNi0xVmxhNmZzUHVIQTl4eTExZVN0MzRpUHA5c3o1RFNqa0U4ZjNMZXlwQjVDRXZQb0VoY2pkbWgyMUpOM1Bwa3VzeTIwOXk2d1hQUXh6UUF2WldWM29aUVg0R3Y3VndfaGZISnQ2a1ZXd0l0YW1XOVJtbW5zOHlyRDNkMnpPX2ZzUjlRNlQ4WmJM?oc=5",
+   "source": "Good Housekeeping",
+   "lang": "en",
+   "published": 1795917599
+  },
+  {
+   "title": "한국화장품미용학회 제32회 학술대회 성료... ‘AI시대 뷰티 마케팅’ 주제로 활발한 학술토론",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5UeEtaNFQ3UDZtRW1wTDNXb3lmckUzOHdHdEwxWjJNQXhvbHU2YTZkZkFYYnVKM0MtMjZxMXZYQ19RZUdhQXV4TlQtX2IzMFRpMGlBZUJBMHNPeEFTMFVLdHRn?oc=5",
+   "source": "CNC NEWS",
+   "lang": "ko",
+   "published": 1795917073
+  },
+  {
+   "title": "Read our Fiat 600 Petrol Manual Long-term test: Report 1, getting to know you",
+   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQbFRhVllwZkhjM1hSQlp1Tm9VN3RCR2lvcVAxVkdtaEZtdmZsR1NacDh1LWJaRXE3eEpyR2tKS00wTWdsU2RzcnNZdW1aTEJwQVNsNnl6XzZTaEpRSGlnWXV6alNFME95S09tWVlGNFhDTTZPRTJteUtVVWR5U1hkOVVjU1JtTE1FU2tUMXJBX2JkNWhhaE5qMWlDb2tidlFNMG9ncS0xRDNOdFJ0dUkyLUNOcWlVc2VUYjFlZGVJSkJmQTdWNnlTVDZiUmt3eW5RaVZfc2pfM3N4eG9jeXRzOHpKalp5ZlRFLUdrXzlmalQyWjlROWpZVm1hRVZULWN0WVFQTzJQaFdwa1pG?oc=5",
+   "source": "NationalWorld",
+   "lang": "en",
+   "published": 1795917025
+  },
+  {
+   "title": "쿠팡 알럭스, 새 홍보대사에 ‘올데이 프로젝트’ 발탁",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9EVUJDLWp3aWh0STNRaUhBYm1xLTdBTXpweUVVN0M5VE05V0t6RnpZV0pWS3FkRkd1MFdxdWJZSjU5cVEtSWNWQVZ5YS1qdzhKSmV4MHptY2hRb2c0aWZ0NnpiZWJNV0pWeE9LWXlmMmRkSFUx?oc=5",
+   "source": "파이낸셜포스트",
+   "lang": "ko",
+   "published": 1795916249
+  },
+  {
+   "title": "Coupang's R.LUX unveils slogan, names ALLDAY PROJECT as ambassador",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1waHcxWlFIMUQ0SC05SEFud2NQSnlnQzJoaVQzU0lPVDh5NnlvdlczZ2Mza0JOTTdDSFRqY0d1Nnl0UnRQNzYyU3JSN1g5WkVONlpJczlfaHpvbGxJVDFFcHZVNlViTy0xUTByZ3lMOW1LZkFvZ2V2bUFwcVdHeFXSAZMBQVVfeXFMTzNWem5mU3hNRVRYNk96c0NZTDZQVmZ6anl2ZjR1UEYwZEptREpGcVJZbktWSkRBbkNabTg4WEd1ZW53UzVGSEJCYkhoOTJGMVV4LVFCX3hRX3ZNT204V2J4YUZmaEk3Wm5OemVBbEU1a2dnUWE4OG40V1UydnV3aFQ1MkdLM2NXcVR5SGVjQnRiUWpJ?oc=5",
+   "source": "Chosunbiz",
+   "lang": "en",
+   "published": 1795915860
+  },
+  {
+   "title": "올리브영 컬러 그라운드는 왜 색조를 브랜드별로 진열하지 않을까?",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE43NUs3YTBpY1FEbFZVdUdSZGpTdzFHaVc0c2hBZF9ybVdQVTFwN0Z5TFhSU1l1eXg0M0tWN05oZ2lodklUVGtWUngwMHh2WkVOVXlHZWdWVkNLX1QtcFlPa0Vsd3FHR0s4TmdEOTdB?oc=5",
+   "source": "오픈애즈",
+   "lang": "ko",
+   "published": 1795913682
+  },
+  {
+   "title": "Can South Koreans give local shea butter a tonic?",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQV0xuelFOODNqMVFqVjY0bklubkRJdGVBM2tqM1ZJQ3RjVGRMQ25fWGQ4X0pIT0RSSVRYcEROdW0zMks3T2gxZ0NxOGJRc2hrUWV5UXlZTzhOOXBoRzEzTzhVdFY3NEZzVFRsU3Z0MnY4b1FFdkhNNVRrLWUyS2VwN1BMVzdsSHBFUlVUcGFkMnVOdWJOeldXWk5xUl9MVW93WTlzME9vcEhxbTNhcUt6b20xQQ?oc=5",
+   "source": "Daily Monitor",
+   "lang": "en",
+   "published": 1795912242
+  },
+  {
+   "title": "올리브영, '2026 어워즈' 발표…글로벌·웰니스 강화해 K뷰티 트렌드 선도",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8tcFFPbS0zVEZ4b3BwazQ0Y2JoT2w3TGJIY01ORmhSS1NvQVNpM3RWLUMtTGJYVkx6cndkZThEcmN5QjdQX0l3Mm9VdVU0dw?oc=5",
+   "source": "전자신문",
+   "lang": "ko",
+   "published": 1795911582
+  },
+  {
+   "title": "올데이 프로젝트, R.LUX 앰배서더 발탁…캠페인 진행",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1NaFNqUmJXVGlDWG83eWZzQjRMVDNMblFDdVJnZl9mSHB2bE5zUHg1dS1scTlSUTdlQkxWSEhrMDhjTVBIUi1YRlNwR0ZwZGhSa3RhLXNrbXhDeWhPMkV6cHFRZUJ2UQ?oc=5",
+   "source": "싱글리스트",
+   "lang": "ko",
+   "published": 1795911262
+  },
+  {
+   "title": "맥쿼리PE 품은 화성·나우코스, 마진 18% vs 4%…격차 해소가 관건",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Fa0dVOGV2SHdXMl9FWlZjVGQ2WU40dml3UjJ3VDliOG5vYlk2SDVINjBoV0RVOXZFMzNmQlBoLXdOV2M5RjhMcG1ZVFM5OEh4RlBGVlBtZkM0bzhVcEZfS2wwcFhFSnlDTGEwV9IBbEFVX3lxTE1Fa0dVOGV2SHdXMl9FWlZjVGQ2WU40dml3UjJ3VDliOG5vYlk2SDVINjBoV0RVOXZFMzNmQlBoLXdOV2M5RjhMcG1ZVFM5OEh4RlBGVlBtZkM0bzhVcEZfS2wwcFhFSnlDTGEwVw?oc=5",
+   "source": "블로터",
+   "lang": "ko",
+   "published": 1795910617
+  },
+  {
+   "title": "\"증정품 퍼프의 반란\"…프링즈, 국내 시장 1위 찍고 미국·일본 진출 - 머니투데이",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBlNlFUT3N6LW5jSXhiaGwwYWI5bDVHWTNtZ3ROeTJGNTlydnZvY2ZzQm5EcUgtTHRodGxwbnFQOF96X1h2Vy1lRU96UldwcXBXMVc4eG41VXRldXIxYnhzS2tjNlozR1hZenpySnFhTdIBb0FVX3lxTFBlNlFUT3N6LW5jSXhiaGwwYWI5bDVHWTNtZ3ROeTJGNTlydnZvY2ZzQm5EcUgtTHRodGxwbnFQOF96X1h2Vy1lRU96UldwcXBXMVc4eG41VXRldXIxYnhzS2tjNlozR1hZenpySnFhTQ?oc=5",
+   "source": "머니투데이",
+   "lang": "ko",
+   "published": 1795910400
+  },
+  {
+   "title": "CJ올리브영, 인기 상품 158개 선정…올해 마지막 ‘올영세일’ 돌입",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBxRHRSRW1vTTdqeS00WWtfR1JrLTdPbURYdFM2MmU4eF9WbmtLeks5M1lKcEYxUzhwbFNfUTIwV0tFemwyd3NEMG4zd0UyTkJueklLUFNSSnhLSUtyRk9iQ2lkeTMxekJvRHhR?oc=5",
+   "source": "서울타임즈뉴스",
+   "lang": "ko",
+   "published": 1795910400
+  },
+  {
+   "title": "아마존 블랙프라이데이 세일 시작됐다…최대 60% 할인에 12일간 쇼핑 대전 > 시애틀 뉴스/핫이슈",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE8wWUlFZGFMcnZKZ2RsZjJQQlJENHUzbXZzZENNQ3BCd3lMa2dSUlRDM0FOOGlMbUpPcUZTeFpIMFhDZTE2TjRqR2Fn?oc=5",
+   "source": "SeattleN",
+   "lang": "ko",
+   "published": 1795909553
+  },
+  {
+   "title": "CJ올리브영, '웰니스·더마' 주목···어워즈 개편",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE45eURGUTZmN0ZzSG5jU0d2SGVUbUJ4ZU1hQmZFRndxNjRwNFNkQTE5ZmVMTFNNV0d0OTJuNVVsZzZPOHMyeWk2VXdleVJCLWFhMVQyNEhvQ3RxVks3OTZuNnVmekhmUUVRckhN0gFrQVVfeXFMTjl5REZRNmY3RnNIbmNTR3ZIZVRtQnhlTWFCZkVGd3E2NHA0U2RBMTlmZUxMU01XR3Q5Mm41VWxnNk84czJ5aTZVd2V5UkItYWExVDI0SG9DdHFWSzc5Nm42dWZ6SGZRRVFySE0?oc=5",
+   "source": "현대경제신문",
+   "lang": "ko",
+   "published": 1795909114
+  },
+  {
+   "title": "80% off: Black Friday ends with huge deals",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQaG8wVmxmanRpNHE3SE1pOWZlb08za2pJMk9hZGt2ejAzektlNU5MMUluWFpVOXQ2a0ZkSlRQSmpSNm9oZGhpLW5zc2tfY2hTTTNlVjJaejJ1b1Jqc1VpUGRpaW5rN25PRVZzQkdDOXJHYk40bkJzeEZPTWpTQ09DSGxUb2ZobE00YjAydmRTNHJxYkJma295WGY2dHJLYTcwSE9rTGpKZXh1SFZ1ZlQwTUJtS3lDUHdyRktZeW1XUVdTUkRCZUZkX1dQMWZrWEnSAdQBQVVfeXFMTU9TVVM5N0RvYVNLR2hxc3dZRG15bUc5RWpLaDhBTjd2aWhPaEJ5M2I3bkM1VzY1bHdQTzNqTkdRYTcxaWtxRF9PN0RTUGxtOFhreEctNmZrQ2NZYmwxLThmWnpUbkdqSU1KNC1fdDhmbzg3SzQwQ1FwM3BWbi0wY0Z6emtWVlhIbTNrR1BrSXYxanBweUNlbkU1LTlaWEZycmdZTlVfaG9UUDFTakdfMTRwbmNYSmFLalNMaWdGZ2NrdmxGbFdmUU54M2lnSUJ1eUFBX0M?oc=5",
+   "source": "News.com.au",
+   "lang": "en",
+   "published": 1795906942
+  },
+  {
+   "title": "[Opinion] 아름다움에도 놀이터가 필요하다 - 컬러그라운드 [문화 전반]",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1OM09tRDYxVm5BV1JYNnl0amhkUDNWYV9TS0plV2Y1YUp3Y0x1MVZObGJZNjVxbklUc09WSkpBNE1sRnc0bElvYlFWcm1FWGZjRTh0Z054dDJ3Y190NUNuZA?oc=5",
+   "source": "아트인사이트",
+   "lang": "ko",
+   "published": 1795906800
+  },
+  {
+   "title": "소장 욕구 자극하는 화장품…뷰티업계, 홀리데이 한정판 경쟁",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB1c01rMTVjSUhyR09YMW1yM3gxdzhLT3FNenRhOVo1SXpjemZ0YTRmeXM4Zmd3VVFnWFUwM1VSRHBTZUVOcUoyMlRvZ1ZmUEJPWW9vRkhoQzVtdDJyS1I1US1sVFZzTU5VdzVkQ1BMUdIBc0FVX3lxTE9yT25icEo4bUotWkJ2RVp6NW51dUhoakxldW1JSG5ZX0RRVkpjUU1TQUJ3NThWcnY5eDF2MUFWa01zaVJyRldBZmdoSXRhUlF3bGJ3RDN0WnFHYkdFUmNGRjg0bTk5bjdMd2VfZkFqWDdJMTg?oc=5",
+   "source": "데일리한국",
+   "lang": "ko",
+   "published": 1795906800
+  },
+  {
+   "title": "Unmask taps founder's beauty pageant experience to reach U.S. consumers",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQzdoNzhtMVVIb3lsVDNiamJnU1N6bExoNEpmdEU0QlZkbzVfS2NGZm95MFZvM0VxLXE1ejVGT0FiN3R2c0Q4RW85SVYtZzFCdXhQdll5c2JVSUdDU2x5RVFSOVVfQ0doX0k0eTctUGQ4VjBLWFdNTldwUWdOaXBuQnVn0gGWAUFVX3lxTE1lVjVZQldfQmlkRlVGSlVNdFA1YTBTM2xPWEo2c0JYZGpJcW1NX1dnXzRDMVVVcWMtc3QyaFI0aWk3X0VhVlJsS3czSkZYNU9jSVBTVE16anZBRTV5QUVYNjJfcnZaaTRYVXJqU2hnV3hkV2VnWDdjS3pXNnFjRXpjVkdVUGRtV3ZublRxZ202N3JiTkxaZw?oc=5",
+   "source": "Chosunbiz",
+   "lang": "en",
+   "published": 1795906800
+  },
+  {
+   "title": "올리브영, ‘2026 올영 어워즈’ 공개→12월 '올영세일'",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE51d09OWTJUQWN6ZTNvUncyYjdFWWRwSDBjNGFOdmVCWGp5b3I5UHZxTkVBQUF1WjN4S3A5bFczeWRndzNxMC1JSGpzMXBhVU1jSmo3ZlJYMml5aW1GY29OV2g2MVFfUQ?oc=5",
+   "source": "싱글리스트",
+   "lang": "ko",
+   "published": 1795905885
+  },
+  {
+   "title": "US shoppers spent billions on Black Friday while seeking wide-ranging deals",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSEpqV0VKRnBCNVJWOWdlemE2aW9yTUlQVE4wWTBlLVRvWldoM0lzZFdXS25kU0VqalZ3RkpiNVg3NEZ5dl9ibnhHVWZpWWxoYWJ0c1hfODB4V0lfSS03MlFsMjlDTk42VkJ6OGpOQUdOT1p1R2Zlc0JrUVltOTdfNTlmMTJ6cll6alFwbWRYRzhFZERRR1lrSVgxYThPWGVHWEFqTTg4MkxKeWtfRVBJajlLWlR4UDA?oc=5",
+   "source": "Newswav",
+   "lang": "en",
+   "published": 1795905173
+  },
+  {
+   "title": "Eau de Parfum Gift Set Market To 2035: Premium Gifting Demand Supports Growth - News and Statistics",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdnJVWnhHUUV5eFEtQzlXQlRJdEh2Z2RtQnRKWkI4cDg1WnN0dzNHdHd6ZUg0blI5TWdRTEFvVkRuTUJ5YUFHY2FJcFZ0N0NKNzRDQTNVNC1QWTlwSFp0ZGR3OFJMVGxmVWI1THFIUm9US0lrazd5WDVWcEFJeGY0dWtGc3lMSmlSMGtkVmpfcUhZOTFMZmE3NDBuYzg3cks3SlpQRV83ZHZJNGJwdDJHSGltZlQ4TXB6eGgtbndITkJjdTZa?oc=5",
+   "source": "IndexBox",
+   "lang": "en",
+   "published": 1795905064
+  },
+  {
+   "title": "한중 관계 개선에 엔터·화장품 '화색도네'…한국콜마·코스맥스도 관심",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9MdVFEcHRha05NdGdUYV9jekgtLU5CZ05tRmU5UUJTWjBFRVZVY3V2Z1BtU0FYSUVaYXNfRy1kYnZSVnJXQlhaelhMZUJ3eWNaUkgySjVObWZSNUhDdVhVSmdMc0ZsdnByN2JTWUFvdi16TzAtc1Z30gF3QVVfeXFMT0x1UURwdGFrTk10Z1RhX2N6SC0tTkJnTm1GZTlRQlNaMEVFVlVjdXZnUG1TQVhJRVphc19HLWRidlJWcldCWFp6WExlQnd5Y1pSSDJKNU5tZlI1SEN1WFVKZ0xzRmx2cHI3YlNZQW92LXpPMC1zVnc?oc=5",
+   "source": "핀포인트뉴스",
+   "lang": "ko",
+   "published": 1795905006
+  },
+  {
+   "title": "Katy Perry and Justin Trudeau Sync Their Styles for a Romantic Getaway",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcy1HUkptbGhRTzRLVFVDTXZBb0czUm5oWTRkU01KU2NEYlRhODRLZjNkclFzdF9FODJTNk9wNGRJR2huSllIRUlpZXg3QlhTeHBrTWw5cS1kMUxPM2Q1Z1V5eHY4SWJCYW16c0pta2ZvVWpLSngzLVdDWnpIcUV6Sm1BTUFxU09EQko5M1VJVTR5dzdnNFlUQVdOTGszbUpPaTgwSmk0RXZwN0dHYUpkVDhGZDlmMzhRMW9iMm9JSVhraGJzd2JzbzRB?oc=5",
+   "source": "Harper's BAZAAR",
+   "lang": "en",
+   "published": 1795903860
+  },
+  {
+   "title": "올리브영, 2026 어워즈 발표...올해 마지막 ‘올영세일’로 연말 수요 공략",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9GNEVsZllBRE94RUh6aU9BQUxMQ2hSX19tSjZsSDByS3UxRWx4clBuQWFJRVEteU01d2RLVG1STzg2MTZTNDhjOUhqY1k3WE4wQU1TNTJQT3VBX0lXWUNUdXdpTTRYdHhIX05iSGlXRTVhZ9IBckFVX3lxTE9GNEVsZllBRE94RUh6aU9BQUxMQ2hSX19tSjZsSDByS3UxRWx4clBuQWFJRVEteU01d2RLVG1STzg2MTZTNDhjOUhqY1k3WE4wQU1TNTJQT3VBX0lXWUNUdXdpTTRYdHhIX05iSGlXRTVhZw?oc=5",
+   "source": "팝콘뉴스",
+   "lang": "ko",
+   "published": 1795902426
+  },
+  {
+   "title": "'Blessed' EastEnders star confirms exit as filming ends",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUUVXVXBJUjVGQVVCNjdPdFplNGZyUWlqVTQ0dzZhUno4Q2FlUHRtTkpoMjkwVWdyVkhJVU5QeXlPakpnbTFhQ1hfM0VDR0NxWnROdnp4am1oNDIxbEdQM3BxX081RUtUdi1rZUVHTllaMGFNRWhDbGt4c0Q5Y0tWeUltdGVkTWtzU2NQRWtnU3NnUXBNWWfSAZsBQVVfeXFMTnBueDJxQy1LdGtCZFRQNDc4MjhwN1lZcGx0N004UUpzbU5oZlFpYnctTjBUQjdUWmY0dkg2dzVOYTZra19iQWxYWEtveDNfcW50eHBJaE96d0M5WmNOM3huV2FydFlkVm5fMWJWNWdiNDV5R1lFN2RVeWRBLUU2dVRZRkFXcEhWTHpIZ2xuUm1qNGdUNFB2VXpIMXM?oc=5",
+   "source": "Metro.co.uk",
+   "lang": "en",
+   "published": 1795901640
+  },
+  {
+   "title": "1억9000만건의 소비 데이터로 본 K뷰티…CJ올리브영, 연말 쇼핑 수요 잡는다",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE94SUlXWjV5ank0T1FpZXBqVGRLQmtaRTYtMkJUeUV1dFRieE9PQ2IwaFVSbzZlZ1Zlcmd2ZklmTzltVnNIeTBSTFRfM1hxOHJRQmJRbk5lNXpvYkxyWnNhOUhKR0Q2MEh00gFoQVVfeXFMT3hJSVdaNXlqeTRPUWllcGpUZEtCa1pFNi0yQlR5RXV0VGJ4T09DYjBoVVJvNmVnVmVyZ3ZmSWZPOW1Wc0h5MFJMVF8zWHE4clFCYlFuTmU1em9iTHJac2E5SEpHRDYwSHQ?oc=5",
+   "source": "경인방송 뉴스",
+   "lang": "ko",
+   "published": 1795900431
+  },
+  {
+   "title": "'65kg→56kg': Season 31 Ok-sun Looks Like a Different Person, Now Bone-Thin and Stunning",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZW8ydnVvNGVvd21nYUxjNEQ4VV9RR2NtNE1yb0VjQWhzejc3Mm1HVzVQUURkTk04bW9KVWw3cmozUTYxeFg2bnFfNlVnTUI1V3Bwak5hVmthX3NDOU9DaklPR3c0RXhkN0lPU3ZuMUd2ME5IRDRuWGw2SjRySjVUbWRrWQ?oc=5",
+   "source": "스포츠조선",
+   "lang": "en",
+   "published": 1795900317
+  },
+  {
+   "title": "'Best eye cream I've ever bought' is currently £8 perfect for 'smooth under eyes'",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYmFkRU1qZHczaThlTEhQMDR5M1BYcnRqWnNRUVFDc19qUEJSa3R6aUlrZHM4aGVrcnV4QXhGbllESzNEaU9IdV9HZDd2cFNTQjM1aGFORXY5MGFFbnQtTjFNbW1HeUhGZFJvWEhQNzBoSXQwaGNDMEd1RUlOVzROZw?oc=5",
+   "source": "Daily Star",
+   "lang": "en",
+   "published": 1795900260
+  },
+  {
+   "title": "1억9000만건의 선택…올리브영, 올해 인기 상품 158개 공개",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ObW1OUmN3UzVtRVVKUjVxM0JjRjU4bUhiZkNCNzUxRG9xbTNJN0dFTDAxRjk4bTlvTllTZ215TVU1SG1VTVA3S3BfQVRVNWo2OWxLd0VieE56OVROQWtiakh3NC1kVnM0LUlnZDFfSjBWZ0lFYXlZ0gF3QVVfeXFMTk5tbU5SY3dTNW1FVUpSNXEzQmNGNThtSGJmQ0I3NTFEb3FtM0k3R0VMMDFGOThtOW9OWVNnbXlNVTVIbVVNUDdLcF9BVFU1ajY5bEt3RWJ4Tno5VE5Ba2JqSHc0LWRWczQtSWdkMV9KMFZnSUVheVk?oc=5",
+   "source": "핀포인트뉴스",
+   "lang": "ko",
+   "published": 1795899795
+  },
+  {
+   "title": "블프 타고 치솟은 화장품 ETF…주간 수익률 1위",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE45YzExajZna0FZVTkzOUNCeE5ZUjExMWpXLWtqSHJ6dV9uNmVnUUR2cHRoWVFUWl9YaHdaQXhkTGlsajg5SW9MdUQxTkhoR1ctdDV1bHZ0alJORkN4YnhN?oc=5",
+   "source": "MTN 머니투데이방송",
+   "lang": "ko",
+   "published": 1795899630
+  },
+  {
+   "title": "CJ올리브영, 2026 어워즈 발표…글로벌 K뷰티·웰니스 트렌드 조명",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ZMEl2ajg4TmhsQ3lSbGVFNnctUWl2VVM0NkdyMVFhVndVRy1TcEJQQzlaZ3paMGd1ZXY4LXFmaWQySkdLUFc5VUxPekhRTS1ob2hCd0ZpM2pkMTBVa3kxMGdqeHV1QdIBeEFVX3lxTE82SUVzZlhwNEZpVEU2Q19qZHRmNlNrLU9nTWk1M1NiSkdBV1JEeFZiMmJ0TXdmRFBkSnFHRWpiNEZDVlBEU1lOajM1dDNaWk5iZjVKZjlsQTNBSHh1SWZCT1JkMGQyYjhURFQ4YXF2d3ZvQl9tdFVoVA?oc=5",
+   "source": "뉴시스",
+   "lang": "ko",
+   "published": 1795899600
+  }
+ ],
+ "content": {
+  "title_ko": "연 5천만달러 수출사 8곳→31곳, 다음 주자는 누구?",
+  "excerpt_ko": "KITA 보고서에 따르면 연 5천만달러 넘게 수출하는 화장품사가 2016년 8곳에서 2025년 31곳으로 늘었습니다. 같은 기간 상위 10개국 비중은 91.6%에서 69.1%로 내려왔습니다. 올리브영 어워즈 글로벌 부문 독립과 맥쿼리PE ODM 인수 보도까지 5건을 정리했습니다.",
+  "body_ko_html": "<h2>1. 연 5천만달러 수출사, 9년 만에 8곳→31곳</h2>\n<p>한국무역협회 국제무역통상연구원이 낸 보고서 「K-뷰티 수출 지형 변화와 주요 시장별 진출 전략」을 보면, 연 수출 5천만달러를 넘긴 화장품 기업은 2016년 8곳에서 2025년 31곳이 됐습니다. 약 3.9배입니다. 같은 기간 직접 수출 기업은 2,757곳에서 4,942곳으로 79.3% 늘었습니다. (<a href=\"https://www.etoday.co.kr/news/view/2654274\">이투데이</a>)</p>\n<p>성장을 끌고 온 쪽은 신생사입니다. 2020년 이후 수출을 시작한 기업이 2025년 전체 수출 기업의 60.3%, 수출액의 30.2%를 차지했습니다. 상위 50개 수출사 중 12곳도 2020년 이후 수출을 시작했습니다. (<a href=\"https://www.news1.kr/industry/general-industry/6369412\">뉴스1</a>)</p>\n<ul>\n<li>수출 5~6년 차 브랜드가 상위 50위 안에 12곳 들어갔습니다. 체급은 업력보다 히어로 제품과 리오더 구조에서 나온다는 뜻으로 읽힙니다.</li>\n<li>2020년 이후 수출을 시작한 브랜드라면 IR이나 바이어 미팅에서 이 숫자를 그대로 근거로 쓰셔도 됩니다.</li>\n</ul>\n\n<h2>2. 상위 10개국 비중 -22.5%p, 시장이 넓어졌습니다</h2>\n<p>수출 상위 10개국 비중은 2016년 91.6%에서 2025년 69.1%로 22.5%p 내려왔습니다. 러시아·폴란드·UAE·베트남 같은 신흥 시장은 최근 10년간 연평균 20% 넘게 성장했습니다. 세계 화장품 수입 시장에서 한국 점유율도 3.9%에서 6.3%로 올랐습니다(2016→2025). (<a href=\"https://www.etoday.co.kr/news/view/2654274\">이투데이</a>)</p>\n<ul>\n<li>상위 몇 개국에 매출이 몰리던 구조가 9년 사이 확실히 풀렸습니다. 국가 리스크 분산이 숫자로 보입니다.</li>\n<li>신흥국은 총판 1곳과 낮은 MOQ로 먼저 테스트하고, 셀아웃을 확인한 뒤 SKU를 늘리는 순서가 안전합니다.</li>\n</ul>\n\n<h2>3. 미국 2위·일본 1위, 채널 공식은 정반대</h2>\n<p>한국은 미국 화장품 수입 공급국 순위에서 2016년 8위에서 2025년 2위로 올라섰습니다. 일본에서는 2025년 수입 점유율 27.6%로 1위입니다. 글로벌 화장품 소매 판매 중 온라인 비중은 9.3%에서 27.8%로 커졌고(2016→2025), KITA는 미국은 온라인, 일본은 라이프스타일 리테일을 공략 채널로 꼽았습니다. (<a href=\"https://www.etoday.co.kr/news/view/2654274\">이투데이</a>, <a href=\"https://www.news1.kr/industry/general-industry/6369412\">뉴스1</a>)</p>\n<ul>\n<li>미국은 아마존·틱톡샵 상세페이지와 리뷰에서 승부가 납니다.</li>\n<li>일본은 버라이어티숍 입점과 매대 회전에서 승부가 납니다. 예산과 담당자를 국가별로 나눠 잡는 게 맞습니다.</li>\n</ul>\n\n<h2>4. 올리브영 어워즈 158개, '글로벌' 부문이 따로 생겼습니다</h2>\n<p>12회째인 '2026 올리브영 어워즈'는 2025년 7월~2026년 6월 구매 데이터 1억9000만 건으로 38개 부문 158개 상품을 뽑았습니다. 베러 웰니스·서바이벌 뷰티·어드밴스드 더마가 새로 생겼고, 글로벌 부문은 국내 매장 외국인 구매와 올리브영 글로벌몰 데이터로 따로 선정했습니다. (<a href=\"https://www.the-pr.co.kr/news/articleView.html?idxno=63538\">더피알</a>)</p>\n<p>올해 마지막 올영세일은 오늘(11월 29일)부터 12월 5일까지, 반값·99특가로 진행됩니다. 올리브영N 성수 등 25개 거점에서 수상작 팝업을 열고, 관광 상권 매장은 알리페이·위챗페이·유니온페이 혜택을 붙였습니다. (<a href=\"https://www.the-pr.co.kr/news/articleView.html?idxno=63538\">더피알</a>)</p>\n<ul>\n<li>글로벌 부문 수상작은 외국인이 실제로 지갑을 연 제품입니다. 수출 SKU를 고를 때 쓰는 사전 검증 리스트로 보시면 됩니다.</li>\n<li>이번 세일 기간 외국인 매출은 SKU별로 따로 떼서 보세요. 어느 나라 바이어에게 먼저 제안할지가 보입니다.</li>\n</ul>\n\n<h2>5. 맥쿼리PE, ODM 2곳 약 3000억원 인수 보도</h2>\n<p>Global Cosmetics News와 딜사이트 보도에 따르면 맥쿼리PE가 어피르마캐피탈(Affirma Capital)로부터 화성코스메틱 지분 약 70%와 나우코스 지분 100%를 약 3000억원에 인수합니다. 보도 기준 화성코스메틱은 매출 1107억원, EBITDA 235억원(마진 약 21%)이고, 나우코스 매출은 약 700억원으로 추정됩니다. 수치와 회계연도는 아직 확인되지 않았습니다. (<a href=\"https://www.globalcosmeticsnews.com/macquarie-pe-acquires-hwasung-cosmetics-and-nowcos-for-krw-300-billion/\">Global Cosmetics News</a>)</p>\n<ul>\n<li>연 5천만달러급 수출사가 31곳까지 늘면서 ODM 생산 슬롯이 협상력이 되는 구간입니다. PE가 ODM에 베팅하는 배경으로 읽힙니다.</li>\n<li>거래 ODM 주인이 바뀌는 시점에는 단가·MOQ·생산 우선순위를 계약서로 다시 확인해두세요.</li>\n</ul>\n\n<h2>출처</h2>\n<ul>\n<li><a href=\"https://www.etoday.co.kr/news/view/2654274\">이투데이 - KITA 보고서 인용</a></li>\n<li><a href=\"https://www.news1.kr/industry/general-industry/6369412\">뉴스1 - KITA 보고서 인용</a></li>\n<li><a href=\"https://www.the-pr.co.kr/news/articleView.html?idxno=63538\">더피알 - 2026 올리브영 어워즈</a></li>\n<li><a href=\"https://www.globalcosmeticsnews.com/macquarie-pe-acquires-hwasung-cosmetics-and-nowcos-for-krw-300-billion/\">Global Cosmetics News - 맥쿼리PE 인수 보도</a></li>\n</ul>\n<p>자료 수집·정리에 AI 도구를 활용했습니다.</p>",
+  "threads_ko": "연 5천만달러 수출 화장품사 2016년 8곳 → 2025년 31곳 (KITA)\n• 2020년 이후 진입사가 수출액 30.2%, 상위 50곳 중 12곳. 업력보다 히어로 제품 싸움인 듯\n• 상위 10개국 비중 91.6%→69.1%. 러시아·폴란드·UAE·베트남은 10년 연평균 20%+\n• 미국은 온라인, 일본은 라이프스타일 매장. 채널 공식이 반대라 예산 따로 잡아야 함\n오늘 시작한 올영세일, 외국인 매출은 SKU별로 따로 떼보는 중\n다들 신흥국은 총판부터 잡으세요, 온라인 테스트부터 하세요?",
+  "title_en": "8 to 31: Korea's $50M+ beauty exporters nearly quadrupled. Who's next?",
+  "excerpt_en": "A KITA report counts 31 Korean cosmetics companies exporting more than $50M a year in 2025, up from 8 in 2016. The top 10 markets' share of exports fell from 91.6% to 69.1%. We also cover Olive Young's new standalone Global award and a reported KRW 300B ODM deal.",
+  "body_en_html": "<h2>1. Korea's $50M+ exporter club: 8 companies in 2016, 31 in 2025</h2>\n<p>A report from the Korea International Trade Association (KITA) research institute counts 31 cosmetics companies that exported more than $50M in 2025, up from 8 in 2016, about 3.9x. Direct exporters grew from 2,757 to 4,942 (+79.3%) over the same period. (<a href=\"https://www.etoday.co.kr/news/view/2654274\">Etoday</a>)</p>\n<p>New players drove a lot of it. Companies that started exporting in 2020 or later made up 60.3% of exporters and 30.2% of export value in 2025. 12 of the top 50 exporters are post-2020 entrants. (<a href=\"https://www.news1.kr/industry/general-industry/6369412\">News1</a>)</p>\n<ul>\n<li>For buyers, the supplier pool is much wider than the big conglomerates. Nearly a quarter of the top 50 exporters were not exporting before 2020.</li>\n<li>Before you sign, check a brand's export track record market by market. Domestic buzz alone doesn't tell you enough.</li>\n</ul>\n\n<h2>2. Top-10 market share down 22.5 points: K-beauty is spreading out</h2>\n<p>The top 10 destinations took 69.1% of Korean cosmetics exports in 2025, down from 91.6% in 2016. Exports to Russia, Poland, the UAE and Vietnam grew more than 20% a year on average over the past decade. Korea's share of global cosmetics imports rose from 3.9% to 6.3% (2016 to 2025). (<a href=\"https://www.etoday.co.kr/news/view/2654274\">Etoday</a>)</p>\n<ul>\n<li>For distributors in Central Europe, the Gulf and Southeast Asia, this is a buyer's window. Brands still building out new markets tend to be more open on exclusivity terms.</li>\n</ul>\n\n<h2>3. US: 2nd. Japan: 1st. Different channel playbooks</h2>\n<p>Korea climbed from 8th to 2nd among supplier countries in US cosmetics imports (2016 to 2025) and ranks 1st in Japan with a 27.6% import share (2025). Online's share of global cosmetics retail went from 9.3% to 27.8% over 2016 to 2025. KITA recommends online channels for the US and lifestyle retail for Japan. (<a href=\"https://www.etoday.co.kr/news/view/2654274\">Etoday</a>, <a href=\"https://www.news1.kr/industry/general-industry/6369412\">News1</a>)</p>\n<ul>\n<li>US retailers: brands that are already working on Amazon and TikTok Shop have sell-through data. Ask for it.</li>\n<li>Brands proven in Japan already know shelf rotation in variety stores, which carries over to physical retail elsewhere.</li>\n</ul>\n\n<h2>4. Olive Young Awards 2026: 158 winners and a standalone Global category</h2>\n<p>The 12th Olive Young Awards picked 158 products in 38 categories from 190 million purchases made between July 2025 and June 2026. New categories are Better Wellness, Survival Beauty and Advanced Derma. Global is now its own category, chosen from foreign shoppers' purchases in Korean stores and on the Olive Young Global mall. (<a href=\"https://www.the-pr.co.kr/news/articleView.html?idxno=63538\">The PR</a>)</p>\n<p>The year's last Olive Young Sale runs Nov 29 to Dec 5 with half-price and \"99\" deals. Winner pop-ups run at 25 stores, including Olive Young N Seongsu, and stores in tourist areas add Alipay, WeChat Pay and UnionPay offers. (<a href=\"https://www.the-pr.co.kr/news/articleView.html?idxno=63538\">The PR</a>)</p>\n<ul>\n<li>The Global winners list is a free shortlist of products international shoppers already buy. Use it to screen SKUs for your market.</li>\n</ul>\n\n<h2>5. Macquarie PE reportedly buys two ODMs for about KRW 300B</h2>\n<p>Global Cosmetics News and Dealsite report that Macquarie PE is buying about 70% of Hwasung Cosmetics and 100% of Nowcos from Affirma Capital for about KRW 300 billion. According to those reports, Hwasung had revenue of KRW 110.7 billion and EBITDA of KRW 23.5 billion (about a 21% margin), and Nowcos revenue is estimated at about KRW 70 billion. The figures and the fiscal year have not been confirmed. (<a href=\"https://www.globalcosmeticsnews.com/macquarie-pe-acquires-hwasung-cosmetics-and-nowcos-for-krw-300-billion/\">Global Cosmetics News</a>)</p>\n<ul>\n<li>31 brands now export $50M+ a year, so factory capacity gets tighter. If your private label or exclusive line runs through these factories, confirm lead times and pricing after the ownership change.</li>\n</ul>\n\n<h2>Sources</h2>\n<ul>\n<li><a href=\"https://www.etoday.co.kr/news/view/2654274\">Etoday (citing KITA report)</a></li>\n<li><a href=\"https://www.news1.kr/industry/general-industry/6369412\">News1 (citing KITA report)</a></li>\n<li><a href=\"https://www.the-pr.co.kr/news/articleView.html?idxno=63538\">The PR - 2026 Olive Young Awards</a></li>\n<li><a href=\"https://www.globalcosmeticsnews.com/macquarie-pe-acquires-hwasung-cosmetics-and-nowcos-for-krw-300-billion/\">Global Cosmetics News - Macquarie PE deal</a></li>\n</ul>\n<p>Research compiled with AI tools.</p>",
+  "linkedin_en": "Korea had 8 cosmetics companies exporting more than $50M a year in 2016. In 2025 it had 31.\n\nThe figures come from a new KITA report, as covered by Etoday and News1. Numbers buyers should know:\n\n• Companies that started exporting in 2020 or later account for 30.2% of Korean cosmetics export value (2025). 12 of the top 50 exporters are among them.\n• The top 10 destination markets' share fell from 91.6% to 69.1% (2016 to 2025). Russia, Poland, the UAE and Vietnam grew more than 20% a year on average.\n• Korea rose from 8th to 2nd among cosmetics suppliers to the US (2016 to 2025) and is 1st in Japan with a 27.6% import share (2025).\n• KITA's channel advice: online for the US, lifestyle retail for Japan.\n\nFor sourcing teams, the K-beauty supplier pool is younger and wider than most vendor lists show. Nearly a quarter of today's top 50 exporters weren't exporting before 2020.\n\nTwo more signals. Olive Young made \"Global\" a standalone award category, picked from foreign shoppers' purchases. Separately, Macquarie PE is reportedly buying the ODMs Hwasung Cosmetics and Nowcos for about KRW 300B. Expect factory capacity to come up in your next supplier negotiation.\n\nHow are you finding newer Korean brands: trade shows, Olive Young data, or TikTok Shop rankings?",
+  "tags": [
+   "K뷰티",
+   "화장품수출",
+   "한국무역협회",
+   "올리브영어워즈",
+   "올영세일",
+   "ODM",
+   "맥쿼리PE",
+   "수출다변화"
+  ],
+  "cards_ko": {
+   "cover": {
+    "badge": "데일리 브리프",
+    "hero_number": "31개사",
+    "hero_label": "연 5천만달러+ 화장품 수출사",
+    "headline": "9년 새 8곳→31곳\n다음 주자는 누구?",
+    "sub": "수출 지형·올영 어워즈·ODM 딜 5건 정리"
+   },
+   "slides": [
+    {
+     "category": "수출·통계",
+     "headline": "5천만달러 클럽, 9년 새 3.9배",
+     "stat": "8→31개사",
+     "stat_label": "연 $50M+ 수출사(16→25)",
+     "what": "KITA 집계, 2025년 연 5천만달러 넘게 수출한 화장품사 31곳.",
+     "why": "2020년 이후 진입사가 수출액 30.2%, 상위 50곳 중 12곳(2025).",
+     "action": "히어로 SKU 1개로 국가별 리오더 구조부터 설계",
+     "source": "이투데이, 뉴스1",
+     "visual_type": "none",
+     "visual_url": "",
+     "visual_credit": ""
+    },
+    {
+     "category": "수출·통계",
+     "headline": "상위 10개국 비중 -22.5%p",
+     "stat": "69.1%",
+     "stat_label": "상위 10개국 비중(2025)",
+     "what": "수출 상위 10개국 비중 91.6%→69.1%로 하락(2016→2025).",
+     "why": "러시아·폴란드·UAE·베트남은 최근 10년 연평균 20%+ 성장.",
+     "action": "신흥국 1곳 골라 총판·낮은 MOQ로 셀아웃 테스트",
+     "source": "이투데이",
+     "visual_type": "none",
+     "visual_url": "",
+     "visual_credit": ""
+    },
+    {
+     "category": "채널·플랫폼",
+     "headline": "미국 2위·일본 1위, 채널은 정반대",
+     "stat": "27.6%",
+     "stat_label": "日 수입 점유율(2025)",
+     "what": "美 수입 공급국 8위→2위(16→25), 日은 점유율 27.6%로 1위.",
+     "why": "온라인 비중 9.3%→27.8%, 미국은 온라인·일본은 라이프스타일숍.",
+     "action": "미국은 상세페이지, 일본은 버라이어티숍 입점에 예산 분리",
+     "source": "이투데이, 뉴스1",
+     "visual_type": "none",
+     "visual_url": "",
+     "visual_credit": ""
+    },
+    {
+     "category": "채널·플랫폼",
+     "headline": "올영 어워즈, 글로벌 부문 독립",
+     "stat": "1억9000만건",
+     "stat_label": "어워즈 집계 구매 건수",
+     "what": "2025.7~2026.6 구매 데이터로 38개 부문 158개 상품 선정.",
+     "why": "외국인 구매로 뽑는 글로벌 부문, 수출 SKU 사전 검증 리스트.",
+     "action": "올영세일(11/29~12/5) 외국인 매출 SKU별로 따로 집계",
+     "source": "더피알",
+     "visual_type": "none",
+     "visual_url": "",
+     "visual_credit": ""
+    },
+    {
+     "category": "M&A·투자",
+     "headline": "맥쿼리PE, ODM 2곳 3000억 인수설",
+     "stat": "약 3000억원",
+     "stat_label": "화성·나우코스 인수가(보도)",
+     "what": "보도에 따르면 맥쿼리PE가 화성코스메틱·나우코스 인수 추진.",
+     "why": "보도 기준 화성 매출 1107억·EBITDA 235억, 마진 약 21%.",
+     "action": "ODM 주인 바뀌는 시점, 단가·생산 슬롯 계약서로 재확인",
+     "source": "Global Cosmetics News, 딜사이트",
+     "visual_type": "none",
+     "visual_url": "",
+     "visual_credit": ""
+    }
+   ]
+  },
+  "cards_en": {
+   "cover": {
+    "badge": "Daily brief",
+    "hero_number": "31",
+    "hero_label": "Korean $50M+ exporters",
+    "headline": "8 to 31 in nine years\nWho scales next?",
+    "sub": "Export map, Olive Young awards, ODM deal"
+   },
+   "slides": [
+    {
+     "category": "Export data",
+     "headline": "$50M+ exporters up 3.9x since 2016",
+     "stat": "8 → 31",
+     "stat_label": "$50M+ exporters, 16→25",
+     "what": "KITA counts 31 Korean cosmetics firms exporting over $50M a year in 2025, up from 8 in 2016.",
+     "why": "Post-2020 entrants were 30.2% of export value and 12 of the top 50 exporters in 2025.",
+     "action": "Widen your vendor list beyond the majors and ask newer brands for export data by market.",
+     "source": "Etoday, News1",
+     "visual_type": "none",
+     "visual_url": "",
+     "visual_credit": ""
+    },
+    {
+     "category": "Export data",
+     "headline": "Top-10 market share down 22.5 points",
+     "stat": "69.1%",
+     "stat_label": "Top-10 market share, 2025",
+     "what": "The top 10 markets' share of K-beauty exports fell from 91.6% to 69.1% (2016 to 2025).",
+     "why": "Russia, Poland, UAE and Vietnam grew over 20% a year on average over the decade.",
+     "action": "Distributors in growth markets: push for exclusivity terms while brands are still expanding.",
+     "source": "Etoday",
+     "visual_type": "none",
+     "visual_url": "",
+     "visual_credit": ""
+    },
+    {
+     "category": "Channels",
+     "headline": "No. 2 in the US, No. 1 in Japan",
+     "stat": "8th → 2nd",
+     "stat_label": "Korea's US import rank",
+     "what": "Korea went 8th to 2nd in US imports (2016-25) and is No. 1 in Japan at 27.6% (2025).",
+     "why": "Online rose from 9.3% to 27.8% of global beauty retail; KITA points Japan to lifestyle stores.",
+     "action": "US buyers: ask for Amazon/TikTok Shop sell-through. Japan buyers: ask for store rotation data.",
+     "source": "Etoday, News1",
+     "visual_type": "none",
+     "visual_url": "",
+     "visual_credit": ""
+    },
+    {
+     "category": "Channels",
+     "headline": "Olive Young adds a standalone Global award",
+     "stat": "190M",
+     "stat_label": "Purchases analyzed",
+     "what": "158 winners in 38 categories, based on purchases made from July 2025 to June 2026.",
+     "why": "Global winners are chosen from foreign shoppers' in-store and Global mall purchases.",
+     "action": "Use the Global winners list as a ready-made shortlist when screening SKUs.",
+     "source": "The PR",
+     "visual_type": "none",
+     "visual_url": "",
+     "visual_credit": ""
+    },
+    {
+     "category": "Deals",
+     "headline": "Macquarie PE reportedly buys two ODMs",
+     "stat": "KRW 300B",
+     "stat_label": "Reported deal value",
+     "what": "Reports say Macquarie PE is buying Hwasung Cosmetics (~70%) and Nowcos (100%).",
+     "why": "Reported Hwasung revenue is KRW 110.7B with ~21% EBITDA margin (unconfirmed).",
+     "action": "Private-label buyers using these ODMs: reconfirm lead times and pricing after the sale.",
+     "source": "Global Cosmetics News, Dealsite",
+     "visual_type": "none",
+     "visual_url": "",
+     "visual_credit": ""
+    }
+   ]
+  },
+  "instagram_caption_ko": "연 5천만달러 넘게 수출하는 화장품사, 2016년 8곳에서 2025년 31곳으로 늘었습니다.\n\n1️⃣ 5천만달러 클럽, 9년 새 3.9배\n- KITA 보고서 기준 8곳→31곳(2016→2025)\n- 2020년 이후 진입사가 수출액 30.2%, 상위 50곳 중 12곳(2025)\n- 히어로 SKU 1개로 국가별 리오더 구조부터 설계\n\n2️⃣ 상위 10개국 비중 -22.5%p\n- 91.6%→69.1%로 하락(2016→2025)\n- 러시아·폴란드·UAE·베트남 10년 연평균 20%+ 성장\n- 신흥국은 총판 1곳·낮은 MOQ로 먼저 테스트\n\n3️⃣ 미국 2위·일본 1위, 채널은 정반대\n- 美 수입 공급국 8위→2위(2016→2025), 日 점유율 27.6%로 1위(2025)\n- 글로벌 온라인 비중 9.3%→27.8%(2016→2025)\n- 미국은 상세페이지, 일본은 버라이어티숍에 예산 분리\n\n4️⃣ 올영 어워즈 158개, 글로벌 부문 독립\n- 구매 1억9000만 건 기반, 38개 부문(2025.7~2026.6)\n- 외국인 구매로 뽑는 글로벌 부문 = 수출 SKU 검증 리스트\n- 올영세일(11/29~12/5) 외국인 매출 SKU별로 따로 확인\n\n5️⃣ 맥쿼리PE, ODM 2곳 약 3000억원 인수 보도\n- 화성코스메틱·나우코스 인수 추진(보도, 미확인)\n- 보도 기준 화성 EBITDA 마진 약 21%\n- 거래 ODM이라면 단가·생산 슬롯 조건 재확인\n\n수출 국가 우선순위 다시 짤 때 꺼내볼 수 있게 저장해두세요.\n🔗 원문·출처는 프로필 링크\n출처: 이투데이, 뉴스1, 더피알, Global Cosmetics News\n#K뷰티 #화장품수출 #뷰티마케팅 #뷰티업계 #올리브영어워즈 #올영세일 #화장품ODM #수출다변화"
+ },
+ "published": {
+  "cards_ko": [
+   "docs/cards/2026-11-29/ko-01.jpg",
+   "docs/cards/2026-11-29/ko-02.jpg",
+   "docs/cards/2026-11-29/ko-03.jpg",
+   "docs/cards/2026-11-29/ko-04.jpg",
+   "docs/cards/2026-11-29/ko-05.jpg",
+   "docs/cards/2026-11-29/ko-06.jpg",
+   "docs/cards/2026-11-29/ko-07.jpg"
+  ],
+  "cards_en": [
+   "docs/cards/2026-11-29/en-01.jpg",
+   "docs/cards/2026-11-29/en-02.jpg",
+   "docs/cards/2026-11-29/en-03.jpg",
+   "docs/cards/2026-11-29/en-04.jpg",
+   "docs/cards/2026-11-29/en-05.jpg",
+   "docs/cards/2026-11-29/en-06.jpg",
+   "docs/cards/2026-11-29/en-07.jpg"
+  ],
+  "site_ko": "https://kbeautyradarofficial.github.io/kbeauty-radar/ko/2026/11/29/brief/",
+  "site_en": "https://kbeautyradarofficial.github.io/kbeauty-radar/en/2026/11/29/brief/"
+ }
+}
