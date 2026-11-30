@@ -153,3 +153,4 @@
 {"ts": "2026-11-29T02:55:11", "purpose": "research", "path": "subscription", "cost_usd": 0.0, "run_total_usd": 0.0, "list_price_usd": 0.5729804, "turns": 14}
 {"ts": "2026-11-29T02:56:41", "purpose": "write", "path": "subscription", "cost_usd": 0.0, "run_total_usd": 0.0, "list_price_usd": 0.401104, "turns": 2}
 {"ts": "2026-11-29T02:59:06", "purpose": "review", "path": "subscription", "cost_usd": 0.0, "run_total_usd": 0.0, "list_price_usd": 0.6987444, "turns": 3}
+{"ts": "2026-11-30T04:05:05", "purpose": "write", "path": "subscription", "cost_usd": 0.0, "run_total_usd": 0.0, "list_price_usd": 0.605696, "turns": 2}
