@@ -166,3 +166,6 @@
 {"ts": "2026-12-04T10:59:05", "purpose": "research", "path": "subscription", "cost_usd": 0.0, "run_total_usd": 0.0, "list_price_usd": 0.5485469000000001, "turns": 13}
 {"ts": "2026-12-04T11:00:59", "purpose": "write", "path": "subscription", "cost_usd": 0.0, "run_total_usd": 0.0, "list_price_usd": 0.45410000000000006, "turns": 2}
 {"ts": "2026-12-04T11:02:31", "purpose": "review", "path": "subscription", "cost_usd": 0.0, "run_total_usd": 0.0, "list_price_usd": 0.4345776, "turns": 2}
+{"ts": "2026-12-05T03:27:39", "purpose": "research", "path": "subscription", "cost_usd": 0.0, "run_total_usd": 0.0, "list_price_usd": 0.5771611000000001, "turns": 13}
+{"ts": "2026-12-05T03:28:58", "purpose": "write", "path": "subscription", "cost_usd": 0.0, "run_total_usd": 0.0, "list_price_usd": 0.380004, "turns": 2}
+{"ts": "2026-12-05T03:30:13", "purpose": "review", "path": "subscription", "cost_usd": 0.0, "run_total_usd": 0.0, "list_price_usd": 0.35780560000000006, "turns": 2}
