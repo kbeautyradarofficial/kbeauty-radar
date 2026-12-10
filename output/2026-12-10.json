@@ -1,0 +1,496 @@
+{
+ "date": "2026-12-10",
+ "mode": "auto",
+ "items": [
+  {
+   "title": "동국제약, 화장품이 실적 이끈다…4분기 매출 2724억원 예상",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE40Tm83YnFRQ1k0ZzN4VkFSMHVyQjN1MEQwanNiQmpBN0dRdk5fRjdkY01LcURpSVR0WHFDZ2w3RENUSlQzQWFlMzAtM25Qd21UeWgtcFMyQUFJay1aZmdyTW1ibmNJNWtSZG5fX096ZGhqTzjSAXdBVV95cUxQSFBna0VpaHI0ZXlGVWFjWFdxN1pZVm9IN0ZzTXU2U01wUmRPbDRPaWZHc29lOGF1MHhHYmd2VVlNUXFic3BXZHpmOFhRNnlvTUpXNFJfaVRQYXhuTU1NbzhwTFBYblNwai10WTZaS24taTRjZzB2Zw?oc=5",
+   "source": "핀포인트뉴스",
+   "lang": "ko",
+   "published": 1796897327
+  },
+  {
+   "title": "현대차그룹, 인도에 7억 달러 투입해 '글로벌 종합 R&D 거점' 짓는다",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9uelZiNjZ0czF3RFliOWVlTnFXSFBUcjNIcGVGMk4wTENNaGY5Q2ttcTNQMllmYzhjd2VUOFlpS3I5c0ZsVVVnWlREbUgya2NULW5ISFFWcUlYUENLLUJvM0paLVJrNFpKQlpNaVRWS3lKcGNo?oc=5",
+   "source": "헬스케어N",
+   "lang": "ko",
+   "published": 1796895463
+  },
+  {
+   "title": "대구·경북 화장품 수출 33.2%↑…대일 수출 98.4% 늘어",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5DaHYyYm5RTGNzUEFxWHllR0lfWVlocndBd2NsUW5PV2dIWlBhLXY5OU5IRmoxbEs3NW9LYzhDaEtRM21WMGt4bDRJV3lMcEgxLW1oTnFpSWR3UUY3MnZiUE5tUTFlX096c3RjREhvVQ?oc=5",
+   "source": "경북일보",
+   "lang": "ko",
+   "published": 1796895457
+  },
+  {
+   "title": "Niine Eyes Rs 200 Cr Fundraise to Expand Manufacturing and Distribution",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMDVRNlBpanNBeVI1OXFoNXhwTTdSeElrZjZmN1o1alZiUVluQ00tNTNpLWRUMFBIWXFqTTFzbmVWZUhUbnp3RkdvNnhtU2k2TjNVT1YybjJRSkw0c05ZN21kQjZEbVhSMnBvQ2pTaWkzLWFsRTBPVWRkQU41ZDhQMmpheGhiOTJoMjJqcmEtSlV6eWFjbEo2TkEyLWV3eGxSLU1qb2JLaw?oc=5",
+   "source": "Indian Retailer",
+   "lang": "en",
+   "published": 1796895115
+  },
+  {
+   "title": "브랜드끼리 겨루던 K뷰티, 이제는 유통 주도권 놓고 플랫폼 각축전",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11b0dqWFJKcU1XM0dPa3MxUlhEWnNOU0xDbHRCNEprNklxVlJoSkMtb01TenZvaF9rWEhmSW9iTnM1ekRSc1FBcDZXNXk2UzlfU1RrT2xXUE44UdIBWEFVX3lxTE5OVFZ5NHdCSm9OTjlrWG5kTThqSXNrb1o4YWtvcFpLUGJ4emlVMkVxSmlfUmtZdlVvYm1mUDNQZTVMZVdLZzlDRmcwZWpObkxaY1RldWhCYzc?oc=5",
+   "source": "아주경제",
+   "lang": "ko",
+   "published": 1796895000
+  },
+  {
+   "title": "KOREA PHARM & BIO 2027, ‘글로벌 딜메이킹 허브’로 체질 개선",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5nVkJDNVk2NF9FNzV2XzVsY0FBX19hWEVTTTVyTWpUN29fWUFrU2JBelJGeFFpdG1zTEdEamdoemU4dms2Y1VDYjQ3QnM1bzJac1A4N3RHZV8zX2ZMczdfUk1EZ00wLThBVWhzZFFVN1BmZ2VoWHBz?oc=5",
+   "source": "약업신문",
+   "lang": "ko",
+   "published": 1796894940
+  },
+  {
+   "title": "'K-Defense' Rises to No. 9 Worldwide as Buyers Line Up for Korean Arms",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUTFzRjduM2ZfS2VidU9Lal9WUGQtSk5tYlBoYmRKMU1IT0RXaUhDeUxNbnhlWU5ObW0tQy10Z0x1aXVmdEdtZmxuVUJlaFJEVmhQRk5ZekFGZlN0SkNyaG5OaTNjR1FIVnprYTZfSmE0NkFpeklKUWI0cElibzQtMTBJenhNaDE2blVxTWR6a3NYOGJ5RXYwa3VNSQ?oc=5",
+   "source": "Seoul Economic Daily",
+   "lang": "en",
+   "published": 1796894627
+  },
+  {
+   "title": "함샤우트 글로벌, '2026 대한민국 디지털 광고 대상' 2년 연속 3관왕",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1wOGdkVmhzMDJPSXl3UVhCZ0tic1FZb0Nkek9YcUcyRjdkaGxFLTBMeGxfVFdYODZPZXhqQzlJdnhzVmctSGFlVk0zaXRPSV9OeVFNOXNjX2ZyMGJTUS1MR2pJQQ?oc=5",
+   "source": "보건신문",
+   "lang": "ko",
+   "published": 1796894619
+  },
+  {
+   "title": "현대차그룹, 美·中 파고 넘어 ‘글로벌 사우스’ 심장부 인도에 R&D 대장정 닻 올려",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4wcWwwLW1ERXhJbWJtX2JfVHhnQURSSVdNd3h4a3QtQWJYSG9mM3Jyd09MVW5fMERKSEg1WC1uTnZRems0Z0FKTjBwVmZoeGZMOEI5LXdBWGxCdEJoRE5lX0Qydi1tcFFTcjJKTG5KZWo3NkpYUlBz?oc=5",
+   "source": "이코노미트리뷴",
+   "lang": "ko",
+   "published": 1796894129
+  },
+  {
+   "title": "내년 바이오헬스 수출 400억달러 육박 … 화장품 질주·의약품 숨고르기",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9GUFNGY2hyemFaV1FpdGluSEtUSHEtVDNIU0dFM1lkZEZqaUtyNUppV3VJMTVSZ1VUQ0gzZ3A5Z3NGUlFGM1VmY3YtVEJIRTJ4bEhrclplZC1lczRJTldfR3RmZ1ZBc0VrWHFVcFl1UnY1TFVIVXZQS1lOc9IBgAFBVV95cUxOa1IwcHo1NGgtd0pzWEl0VWtNTFBjLUo3OG95Q0pwbmkwTFgwWURveW1PcmVlMkhwOEhrRTlvT2VhT0tBTUZSaW81Z0haN1NFYWhaMzNQcmlSV3AyQjRZbmdHZTVPdm5wYVVPV2xBVE9VSTZkb3Q5T3lrUUN0YWZveQ?oc=5",
+   "source": "뉴데일리 경제",
+   "lang": "ko",
+   "published": 1796893728
+  },
+  {
+   "title": "“해외서도 ‘올영 순위’부터 묻는데…” 무신사·올리브영 공방에 가려진 K-뷰티 속사정",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5vdXdkLVVzenBkdW9IT2c5MXlEckNGRTM3aDNYeVhlX250aW1yWDFSTTRFbllCNUdVdnJNVndPcXVjYUtsUFphTWhyeDRiWjhHUVFPYl9id3ROQWYyZVY5SA?oc=5",
+   "source": "마이데일리",
+   "lang": "ko",
+   "published": 1796893275
+  },
+  {
+   "title": "[이슈+] 무신사가 쏘아 올린 갈등의 공…K뷰티업계의 우려",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9oeEZvdm9EY2ZxY1RXQzgtU3UwbTAtM0syRjlULTZMZ25nbVBvdk02ZEMyWXpYMkdOODJ0UFJBWUlaQkdNcmRkTUdaSU5Ka3ppczdpR3ZqR1UtOXM5aGVIWXRKd25PSU9QTG1PQg?oc=5",
+   "source": "ER 이코노믹리뷰",
+   "lang": "ko",
+   "published": 1796893200
+  },
+  {
+   "title": "South Korea's LG Household & Health Care Seeks to Acquire Vegan Brand Purito Seoul",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4ydmFUOTh0RE5ENEdCd1AyOW5yeG1pRFNzVHVjT0J4cGVyV2prTHdnc0NMVm1ET090UU9ndzJneXR4VXFnZ3hYaUJnclh4bzdablU0?oc=5",
+   "source": "매일경제",
+   "lang": "en",
+   "published": 1796891870
+  },
+  {
+   "title": "'SHENB Seoul Summit' Draws 150, Including Medical Professionals",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5sbUtXQm1VdWFKY1pjc2ZJOGRmanowSm8tSEZHekN6T0t2XzBSYXducVE1bXNUd2RoelYtQUpQNjFMZktjOVlVWk9KVElROGJxS3lr?oc=5",
+   "source": "매일경제",
+   "lang": "en",
+   "published": 1796891370
+  },
+  {
+   "title": "이선정 CJ올리브영 대표, 매출 19% 늘 때 순이익은 뒷걸음",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE10MnFPUElHa0hwTXg4bWFMYmZGaGR0MHdBMklVSl9hR25lblkyRzVPVndrQ0VSeXJVSXp3Z3dmeVNtUHltdVpGMmFucWdLVXU2bTY4VE15MGVaV3M2bFNBcGN0Y1dWREHSAWtBVV95cUxQdXpfeWdLWEJGYjY0czJYNmo2NUZXaWF0dm05MGZzb1l3U0Fja1l3clV4MWZJRnRVSXpkQTJGRWhXdUdvREdvblhjNXZmSjhsam9weGZaQTh5OUhWYmlNNTlZMjg4MjVkeE9adw?oc=5",
+   "source": "CEO저널",
+   "lang": "ko",
+   "published": 1796891235
+  },
+  {
+   "title": "에코마케팅, ‘메타 에이전시 퍼스트 어워즈’ 8년 연속 수상",
+   "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxOdi1wSGxyc2hIeVBOVVVMSmR2NkZqcE9Rc3hwM1FVWlhiMUVFYV9rb1hzNU5SazN2cEpRcThJM3JTT1E5ZUpvQjE2QkVUaUd4a0k4Q1BKbUJtQ0VnWkdUbDQtZDVjU2VfSkVxLXpfZ3NzS2dHQ2xhRzFPVTVaNTM4eDN5Nk5iVUFhY19FNl9SYWU2aUtRUWo5djhGa0NYcVFjZUhHN2MtTEpmemdYM1BzWGVnTy1PYkdPOFFyMWVLQkVYLTVfR051YXBicUZzc1B1SHVmUjFIRFJYWi1XZFFyNDVOcXFEcXVNSFd6VWliVndjTy1ZdXhIZ09SUHJodlRPRXNfWE1INDVaeFJzMGZZcmFSWUtReEpXT002RXBudERFdV9MNkNaUHA1dnZvc2Jobmc?oc=5",
+   "source": "디지털 인사이트 DIGITAL iNSIGHT",
+   "lang": "ko",
+   "published": 1796891175
+  },
+  {
+   "title": "'Can't Take Either Side': K-Beauty Brands Tread Carefully Amid Musinsa-Olive Young Clash",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB2ZTktdzV0bzN6Y3dQR1VBQU5YY21qLUNzZE5EbTRiQmNKbjk3YjA1MHMyMDNzbF9vTUJaWWRHczE4eXhKZ2ZRNnF1aFdMSUlFaldEMElB?oc=5",
+   "source": "뉴스1",
+   "lang": "en",
+   "published": 1796890605
+  },
+  {
+   "title": "더일론, '100만 불 수출의 탑' 수상… K-에스테틱 글로벌 시장 개척",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83NFJZbGk1UFBKM0JoUGZ4RDhabUFEZVNtSUpFN2V5eXotT1FRa2FmNXRJN1BBWXNjQjhWVHU1Y3cxa1pCaUZTWDVwT0tfdG1EOUY3eDQ3d1RkUmRSSUlyOTZZLWhTOWl5eHkwV9IBckFVX3lxTE4zdkdqTHdIZ0FJOTJCbkF2aEgwY2U4YUcwNTBlMG95U0tTX2dwb083ak90cHVzbVFUbW9vQmYtQzQ0b01wTGpuYXdQd2xNY2pEWmVJT0kwUVluUldKZVZvY011U0E0cGZsd0dEWWFSSGUxdw?oc=5",
+   "source": "머니투데이",
+   "lang": "ko",
+   "published": 1796889900
+  },
+  {
+   "title": "\"어느 편도 들 수 없다\"…무신사·올리브영 갈등에 눈치보는 K뷰티",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5BUWlFX0RWUFpTY2NXN2Fvd1NRaDRTcmF4Tnh1SFVNeWtFR3M2U2xwUGlWd3lEcy1INHpqZS0tbXJocmRSX19fdHp1TlpiZnUzS2RmZGtVeEs4Vmpfa2Nv?oc=5",
+   "source": "뉴스1",
+   "lang": "ko",
+   "published": 1796889858
+  },
+  {
+   "title": "무신사는 왜 올리브영을 저격하나…K-뷰티 ‘유통 패권’ 전쟁 서막 [이슈+]",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1WM1BQN1hucG15eTRIMkRDZnJlZjBvYmxsTDY4VHdaZXBuUlhjaVR5eWRIanNjWTk3cl95dGpfdjZsTzdfVHZkaEEyRGZSRG9GZ1lYRWlhWW4zU290Nmhzakk1cw?oc=5",
+   "source": "에너지경제신문",
+   "lang": "ko",
+   "published": 1796889600
+  },
+  {
+   "title": "Winners of the \"ASIA BEAUTYTECH AWARDS 2026\" Announced by istyle Inc.!",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcWlPY1Atb1FTNWRmVXdHZjdISnBkbTFJRGFRelQ0NEFHUVZxdGowSkp5Z0J0aFlBWUlNOGdXR082VFNpRkpWcGNna1FyenhfUFJQVWJzSXBqNFFXdlZtQ1JOQ0NkdVBIaVZ2bXlPRHNHQzY3azFsa1Q0RVVxcGpQWUJlM1pWbENaYm5JWnl6V2VjckNJNERWREI0VDNvYUY5Q1diWlZjM0lRdXYwRFgzR0VsZlktYWZ6NzZKYlE4VWJ6UQ?oc=5",
+   "source": "Business Wire",
+   "lang": "en",
+   "published": 1796889600
+  },
+  {
+   "title": "Why are Koreans spending 200,000 won on French niche perfume?",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1iX0o0Y3lsY2NYOXlfMXVoSWw2UmxRRG9SaGdxcEVCTFpZVzBzWHRyUTEwc3RZZk1yb3BaZkNOTmVwb2RRNUlmdktMVU5LLUlKa05veGZaZw?oc=5",
+   "source": "헤럴드경제",
+   "lang": "en",
+   "published": 1796889600
+  },
+  {
+   "title": "숏폼 보다 물건도 구매…틱톡 내년 3월 국내 ‘틱톡샵’ 출시 ‘",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5SWkdmSEhXUU9mTVRWVWpBU0dTTXdELTFFUVN6MXB1RFdkSFF6YnU0MWp3V0Z3Nkg2UjdfZEo4Zkp1eTdLWmhjdHI0VDVzU2IzNEwtRUR3?oc=5",
+   "source": "중앙일보",
+   "lang": "ko",
+   "published": 1796889551
+  },
+  {
+   "title": "[2026 유통총수 경영결산] 대상 임창욱, '종가'로 세계 공략…이젠 수익 방어전",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1yU0tJWEo5bUh1WUhVQkkwbEI1Um9WQU1nMmlhZzh2bzhXa2plUU81bVNlVlB5Y080QlpWT2w5dXJxREx5ekQ5S3h1bEVtUjRKYU82NjNET1NIQ0dWZi1YS3RNcGJiOVVpVFpDNm84c0Q5UUXSAXdBVV95cUxPdmwxOGk2bzRFd1lIYUVFYXNKQy0tclR3OFQwRlRzb0ZsMFhZaW12SXVnbS1TLTNhZ0xwWk1aZVRQeGc1NmFER2Q3Y2ZQZnI5blcxanpjalZLMkliNDVZcjNlaDd3T1ZVN3ZWY241bG9lNG4zdWQ4NA?oc=5",
+   "source": "스트레이트뉴스",
+   "lang": "ko",
+   "published": 1796889300
+  },
+  {
+   "title": "‘I Am Solo’ Season 34’s Young-ja Says She, Not Mother, Sent Young-cheol a KakaoTalk Message",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVG1NWmI3ZmtBMU12a2ppMEluX04yek50NWJTbEk3NEFsZFR4OGhuelpEa3V4ZXhhSzN6LVJTVFBUN1pSckYyQVBMcW84REI5cW9IRDdtejEzV21aRVB5Z0pvZFk1cUJ2Z2Y2S3JpZURVUENZUGFOMHRUOWpSdllkdnFpNA?oc=5",
+   "source": "스포츠조선",
+   "lang": "en",
+   "published": 1796889045
+  },
+  {
+   "title": "Olive Young Faces Allegations of Store Entry Obstruction as Conflict with Musinsa Intensifies",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ES2NkQk4wSXVPa2tmTzZxR1FCVmNNZnE4UUdHcVZPZ25iZUlvakFCM0pWUnhVQU5pY3hTSktuaXE2WUtnZE1tcmVGdDQwazBxaWZtSl9WTjhsZU1NVnA5dk5hNWZzaV9MWkZ2YjV3?oc=5",
+   "source": "머니투데이",
+   "lang": "en",
+   "published": 1796889000
+  },
+  {
+   "title": "바이오헬스 내년 388억달러…화장품 49.1% 차지",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBOZElkcXljSjk1RlNLZ0E0cXZDNVpsbDh5Z2g1SzBrVm5qTFdsWV8xOU9sSzdEbHpLUDR3eTh2MWJqbWM0NkZ1UFc5MXQwV094cTZjOWtnRWp0cVNwLXVuY0ppSjQtRkE?oc=5",
+   "source": "자본시장뉴스",
+   "lang": "ko",
+   "published": 1796888468
+  },
+  {
+   "title": "\"Rather than watching our backs at Olive Young, we're looking elsewhere\"… Signs of a 'De-Olive Young' shift in K-beauty",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9RVHVrR1EzS1ljV1JlNGQzOXJ2YzRSazJ0V2E2a0RJSWU3Y3FwaUF3SGg0VHNNT0JGRGdscDlUQ0dxUmZuLVZyMDM0N2IxVXNFZTh4cVRRaUVVUGJzQzV3YXlGQ2ZQZS1PRUxuNFF3?oc=5",
+   "source": "머니투데이",
+   "lang": "en",
+   "published": 1796888400
+  },
+  {
+   "title": "[ANALYSIS] Olive Young, Musinsa clash over alleged supplier arm-twisting",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTkNvT0dUOHN0VHBkV0Y3UDdOdm4wMkk1M2tzekk3bmpvVjhGMUlwYktMV0FCdDNDUWdROXdlb1R3SDFKUXkwXzhZd0I3Ym9jOV9pQUdya1FKU0xJX1c3TkQyZE5wSGFTOTBxVUdSMC0ydkJiNHZaOHhnc3RvaWRRbjNUS2xfLS1nUklkMURNWUZOQ2REaDZ2Ql9jUnNadUFFamhzSlpURG1KdmxIRl9zYVIzQ1FKSkp60gG-AUFVX3lxTFBSbHBTZkhNVzMtZHkxVUp6amtRTERnS25NUUkwYVNoenZ0VnlWdG5ZZS1tU0lWX1FjeDJfcFRSNGo3cE1jM1hoWFF4RjRDUFN5eml4dlFLVHJqYUU2aUdyMTdMM0xMV012bTNFN0NWYm1EQlJQaVJNRGpmN09rQ00tM0ZCaDJOcEpFeExseGJuenYwMzlrUDQ2aWh3LUpvdmVXVXY3cG5BR1lkN2NrWkk4VUZPMThWa0tYWTRiTWc?oc=5",
+   "source": "The Korea Times",
+   "lang": "en",
+   "published": 1796888343
+  },
+  {
+   "title": "The Letter From Jang Shin-young's Son That Brought Kang Kyung-joon to Tears... He Went From Calling Him 'Uncle' to 'Dad,' but Kept His Surname 'Wi'",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPS0oxRmRCbG9zNHhPZVE0S2xuNzNVOXlodDJ3LW1ISDlBYW5yRzFGbVhKN1lISDgyMmFvY2V0RlU3RnhLVVBMQ2d4cXdZVzBLSVlVbjRRMmxTMm5kSVJ3ZWdYOVhJbm9OTlM3ZTJFdHNMUEczUS13d3ZuOHptV1B3bUp1Yw?oc=5",
+   "source": "스포츠조선",
+   "lang": "en",
+   "published": 1796888247
+  },
+  {
+   "title": "\"에이투지 제작력·펜타브리드 마케팅 시너지\"…컴투스엔, 광고 어워즈 수상",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBOMTdac19sQ1RLMFp0ei1Bd0FSb3RGcWU5SXpTRldJRnZ4TWVOLURidjVha0V5Y3lzSzN5U3M5OHF1TEd2VmpIZHlubWhESlZFaG94ZFFR?oc=5",
+   "source": "지디넷코리아",
+   "lang": "ko",
+   "published": 1796888145
+  },
+  {
+   "title": "Seo In-young Recalls 10-Kilogram Gain After Divorce: 'I Was a Pig'",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSzZybHU1NFppeUVXTWloMXJjazJYX0l4MFBzYmJlS0lsams3SGJSZ1ZoQ19PcnFHdVphbXRjR192MkJpSFIzcHFiaktJV3pnSjdUZHhpUVJONlU1T1RzdHJFTGhkZHh2V0hNcEk5ZXZ6TDNvbm9JS2dGcXBCeE1hM1d3TQ?oc=5",
+   "source": "스포츠조선",
+   "lang": "en",
+   "published": 1796887934
+  },
+  {
+   "title": "TikTok Shop to launch in Korea in March 2027 as viral videos drive sales",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOX2gwMFJnWlk2ci1QWk9MaVFYblBKSEpnQzJxcVhNaGdtTUR1YXM4R1RJdExrQUI5MERvWmtVdnFMOG5CMnlsUnYyeWFXMmR5eThSemhZdlJnX0pLTkFLUDlsdDNCSFgxU1cyYUpMQmRyN1ZRZEc0SXZGclU3ZlUzdGxzcTZnT200NTJ6bHBrMTBiVjdxWEhleC1hRDV3cVUyTjJLMy1qTFMzcDJqdUFGc0ZIbHNtWFJUSHdnM210UQ?oc=5",
+   "source": "Korea JoongAng Daily",
+   "lang": "en",
+   "published": 1796887856
+  },
+  {
+   "title": "Sell for 10,000 won, pay 5,000 in tolls… The bill from Olive Young, the 'industry leader'",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5JU0RlaUQxd2V3SGhETFkza21jRWU3X3hBWjYtME01U2tnajBxUjVaYkZEcjF0SUZfZXdieFoxQWozVkk3R0lGX1IxRHBaU1lMVk02djB4NHRxLUZ2NmM2VEdFVGFSYnFOdXJSS1Vn?oc=5",
+   "source": "머니투데이",
+   "lang": "en",
+   "published": 1796887800
+  },
+  {
+   "title": "Look Fantastic expands own brand offering with LF Accessories launch",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSThKVkEwUjZuSjFDMkY5cWxQSnRMYVFMZHQtWEdRQ1o2amVMblozZlRUM1BkeXdVaVJRRWFnWU5qWi1UWXdxSnY2Z0xqR3ZzVEdLUHVsMmFKZm5OaUxUWXBRLXFzNV9nM0dzUEgwdFN5R3k4SjQwWG1iODJDdjF2cG05UkJCbVFYbmwtdEIzVGExRlczRUVHOGxjeGVqdTRSd3FHYjJnMkw4WlFsRDRzWVJOVW11NWI0X2U0aWRwTmMxa01KNnE2VTJDX2g?oc=5",
+   "source": "Retail Bulletin",
+   "lang": "en",
+   "published": 1796887728
+  },
+  {
+   "title": "ILLIT's Wonhee Says MOKA's Cheek Pinch Was a Friendly Prank",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUDdfa3djamttSVBoN1VsUXl0aTJmdmtzZWxiQmRkRUJranlqdWo3ZGhFRGRSX1pkSFdzN29rdVBxZGlkQ1lfbUIzRlZQUjhoNUROWERpRjlMNjJrTmdlcC1oX3JNdXFUUXg0Q1RnRG9Xd0FLZVZMVENIZDUzTjhwdjdyQQ?oc=5",
+   "source": "스포츠조선",
+   "lang": "en",
+   "published": 1796887725
+  },
+  {
+   "title": "틱톡샵, 내년 3월 국내 상륙…이커머스 시장 경쟁 격화 예고",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5YLV8tU3pvd0Rqb2d0aWM3cGwxbTV1akltcmRNOHpFTVNPeDF0by1CUHY1bFVIMTBMQ1BFMHFHNFJHdXVRWHgxanR1YUJ0UUMzUkY2N3FkTjdDeXlULWIxNFNta2o?oc=5",
+   "source": "매일일보",
+   "lang": "ko",
+   "published": 1796887717
+  },
+  {
+   "title": "바이오헬스산업 ‘수출 성장세’ 지속…내년 388억 달러 전망",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBEcE84TFZnTmZBd0ZaMDF4SWpkQzlWb2NraHZFd3NUZFNuVEZIMGRWYUVRMVdtcnZTOUhMdDU2U3FaMkZrbWdYckR0SFlIeGItUFFWMFFNVWZaTmo5X3ZJS3UyTTNnQjNZcWZKX2p3?oc=5",
+   "source": "라포르시안",
+   "lang": "ko",
+   "published": 1796887254
+  },
+  {
+   "title": "K팝 넘어 방산으로 번진 한류…한국 무기 수출 세계 9위",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9OR09QT3ZRMzYyYjlsWi01WGpXOF9nSld5TDFwVUxTeVJwOXBBRTk0V21taGJlcEVUVmZUOFdWLVhPVEJhQWx3QU1XWQ?oc=5",
+   "source": "재경일보",
+   "lang": "ko",
+   "published": 1796887246
+  },
+  {
+   "title": "K-뷰티 폭발적 성장…바이오헬스 수출 388억달러 전망",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jbGtmQWoxZVZZWDdKR2VQQXBleEw2V25iUHdlMjlHLTZJdUkwRWlXLTJSYUliMk9iYmlBck9KbUhTNjRldWRYSGIzLU1Idi00RVBGT09RTlZBb0szZVJaRlpOTHZKT2NoanQ4TdIBcEFVX3lxTE5PZlJfenNPdFhURlpxRW5zS2poeXhfZ0Nlam93VGRhby05ZG5oampQQVJ5MXpYZ3ZQenRNcVV0SlpDOVN2c09Dbk9xbHZZelVQRXFxaEhNS3FZTE9rTEN0TWpRTkNqdXpadU1VblJ3ZEE?oc=5",
+   "source": "엠에스투데이",
+   "lang": "ko",
+   "published": 1796886903
+  },
+  {
+   "title": "K-바이오헬스 수출 337억 달러 전망…화장품·바이오의약품 성장 견인",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5GeEc3enRwWERHWC03bjFPOTNIbkVEXzJIZkJHTWk0UldwMVJnQXpDanZGdDU0M1lZNjdWWS0waUJEcG9UWFJ1X1ZWcC1SalNZS25pekt6SWpMYkR2ZDd2Rm94cHQ?oc=5",
+   "source": "매일일보",
+   "lang": "ko",
+   "published": 1796886766
+  },
+  {
+   "title": "대구경북 화장품 수출 5년 연속 증가…K-뷰티 열풍에 285% 성장",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBUWFd2M0hoWnRUc0dvSlFyejI3anpFVmw1b2Z2UTRWRm5OOGlDSThUcy1veXlaamhWWi1DMlJ0X3Nyd3BoWFRINzItVmhwSXFIUWQ5dzNkZWtlV3A0eDlVbUVn?oc=5",
+   "source": "매일신문",
+   "lang": "ko",
+   "published": 1796886747
+  },
+  {
+   "title": "'초격차' 올리브영 vs '후발주자' 무신사, 정면충돌",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9qUmpNMmdDeHduMkJSVjMtU3ZJWV93UGR2Y3YyNnVJZi1pRzh3SkNHRlNPUGRSTXg2ZEtoZ2lQZjZtYzFDMXpSaU80N1NqTDlXOUstV3V5bVBLM2xxN0gwQ2dxZC1zNy1VazhGVkFMamNrQzd5bU9V?oc=5",
+   "source": "약업신문",
+   "lang": "ko",
+   "published": 1796886720
+  },
+  {
+   "title": "동국제약, K뷰티 더마 브랜드 도약…화장품 수출 2500억 전망",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBUNVk2RWsxZU5IZ253dGRpOG9VamhlSzFCc0M1WUFuYzFyTW0yZFJpRkdGeksyN21VdVNoVExUd0pBY0Nfb2EzdlkyMXNHeUpkeXduVG81TFM0U2ZGdHZJRTcxc0FiQ1YtRGpz?oc=5",
+   "source": "컨슈머치",
+   "lang": "ko",
+   "published": 1796886498
+  },
+  {
+   "title": "성분만으로는 부족하다…K-뷰티 ‘찐더마’ 경쟁 돌입",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5lZ3pPR3FjejlQdGV4Zk1IVHFCWVE4c3dUdmhmeDdJemkxV2c5LWJnNXlURk9PRnN5SWhQQ0pub2dTQzhwbWwyZl9ZZ0p1MmZOdHlSdFV1MEpUdVJBelNjXzBLdw?oc=5",
+   "source": "코스모닝",
+   "lang": "ko",
+   "published": 1796886320
+  },
+  {
+   "title": "K뷰티 호황에 바이오헬스 수출…내년 388억달러 전망",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9IdzFlV3F5TV9nOTdlWjVtMUxMN3pUMjdOMGJCWmo4dlZDZUVVTV95aktJQVBMalNVS2UtcGJmUnhzb1pITDY4X2JIVG5hdEp0b3pRMDQzcWtETjd5Wm1nZ21ZbkRLQUdCTUs3RNIBcEFVX3lxTFBTalFvWjNGQ0JQdGhGS1daMmNDeHFiSmFIS29WVi1ubmhNNTdBeDBfcWl4a0pZdVZUNzNjSkM5bVVnZ0FDcHBCRVhvbVA1OFBnODRXTnZHUElqdTllWXVnTGNpX3c5NE5aMVk1UmF2NFU?oc=5",
+   "source": "미디어스",
+   "lang": "ko",
+   "published": 1796886245
+  },
+  {
+   "title": "대구본부세관, K-뷰티, 세계인의 관심 속 뚜렷한 성장세",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5iOEV1VXRhQzgwRjc4c0hDV1hPNEVWRThodGFQcXJDVmhCM0hTck53OVNHSTdFaUVYdFlWdEJTU052Tnd4RF9TS0JZc3lBenVkYkw2WkFjRXVkNFdUR0kxalNqMEVNbnd1MkE?oc=5",
+   "source": "Daily NTN",
+   "lang": "ko",
+   "published": 1796886165
+  },
+  {
+   "title": "I Went to Seoul to Find the Best Korean Moisturisers—These Are the 11 You Can Buy in the UK",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1JX19OV3c0WXRRQjJhdzBGRUx5UXVZNW1jdVM0UVRfajFaRlpXd3FEYmpZaEV3V2oxaWpvSHVIRm0xVmI5VmpSS1JhYkx3VGxsblRDcGtjX3RvQjlRWWNCQlRWbW9PX3JCaUNpMHY5dmZYek9J?oc=5",
+   "source": "Who What Wear",
+   "lang": "en",
+   "published": 1796886000
+  },
+  {
+   "title": "2027년 바이오헬스 수출 388억달러 전망, 화장품이 성장 견인",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5SZGVnWU43NHdOeC11dHA1bzZQNThRV1Bja0VrYmVPOHEwSmV1UEVMT1ZjdURYblhkVzI1UUlBcDlhRE5lOHl0S1QwNk5lX2FVMWktVWZHUkc0bEk3bERJdE5NU3k?oc=5",
+   "source": "https://www.entv.kr/",
+   "lang": "ko",
+   "published": 1796885668
+  },
+  {
+   "title": "대만 언론 \"K팝·K뷰티 이어…한국, 방산시장서 또다른 한류\"",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1reEhhdHYtbV9Yd3dnejNJVTl4RGV0OFYyRHA3ckxKaXhxeFV5cFhxZmtUOWthSkZrZE9ickFLUkhoblR5NC1hNzlJTHc0b1ZkbkZDcDZERVAwWmFhNjlRMjRvVXU2eGxUMHZBaGlQMVk0RnVN?oc=5",
+   "source": "연합뉴스 한민족센터",
+   "lang": "ko",
+   "published": 1796885485
+  }
+ ],
+ "content": {
+  "title_ko": "화장품 수출 +25.2% 전망, 2027년 판은 유럽·북미?",
+  "excerpt_ko": "진흥원은 2027년 화장품 수출을 190억 달러(+25.2%)로 내다봤습니다. 성장을 끌 시장은 유럽(+36.6%)과 북미(+35.4%)입니다. LG생건이 퓨리토서울을 4000억 원대에 인수한다는 매경 보도가 나왔고, 무신사는 올리브영에 입점 방해를 멈추라는 내용증명을 보냈습니다.",
+  "body_ko_html": "<h2>1. 2027년 화장품 수출 190억 달러 전망. 성장 엔진은 유럽·북미</h2>\n<p>한국보건산업진흥원이 12월 10일 내놓은 전망입니다. 2027년 화장품 수출은 190억 달러, 전년 대비 +25.2%입니다. 바이오헬스 품목 중 증가율이 가장 높고, 바이오헬스 수출 전체의 49.1%를 차지하는 규모입니다(<a href=\"https://www.medical-tribune.co.kr/news/articleView.html?idxno=216277\">메디칼트리뷴</a>).</p>\n<p>바이오헬스 전체 수출 전망은 2027년 388억 달러(+15.1%)입니다. 2026년 추정치는 337억 달러입니다(<a href=\"https://www.etoday.co.kr/news/view/2659160\">이투데이</a>). 같은 해 의약품은 130억 달러(+8.2%), 의료기기는 67억7000만 달러(+4.0%)로 예상됩니다(<a href=\"https://www.medical-tribune.co.kr/news/articleView.html?idxno=216277\">메디칼트리뷴</a>). 바이오헬스 성장분의 상당 부분을 화장품이 만드는 구조입니다.</p>\n<p>올해 실적도 전망을 받쳐줍니다. 2026년 1~3분기 누적 화장품 수출은 111억3000만 달러, 전년 동기 대비 +31.0%입니다. 같은 기간 바이오헬스 전체는 +19.4%였습니다(<a href=\"https://www.dailypharm.com/user/news/343842\">데일리팜</a>).</p>\n<p>핵심은 시장별 증가율입니다. 2027년 전망치는 유럽 +36.6%, 북미 +35.4%입니다(<a href=\"https://www.medical-tribune.co.kr/news/articleView.html?idxno=216277\">메디칼트리뷴</a>). 내년 계획은 총액보다 채널 믹스를 기준으로 짜야 합니다.</p>\n<ul>\n<li>EU는 CPNP 등록과 책임자(RP) 지정, 미국은 MoCRA 시설 등록과 제품 리스팅을 1분기 일정에 먼저 넣으세요.</li>\n<li>바이어와 리오더 주기를 잡기 전에, 시장별 물류비와 MOQ를 반영해 마진 구조부터 다시 계산하세요.</li>\n</ul>\n\n<h2>2. LG생활건강, 퓨리토서울 4000억 원대 인수 추진 보도</h2>\n<p>매일경제 단독 보도에 따르면 LG생활건강은 비건 스킨케어 브랜드 퓨리토서울을 보유한 하이네이처의 지분 100% 인수를 추진 중입니다. 거래가는 4000억 원대로 거론됩니다. 회사 공시나 공식 확인은 아직 없습니다(<a href=\"https://m.news.nate.com/view/20261210n29754\">매일경제</a>).</p>\n<p>같은 보도에 따르면 퓨리토서울의 직전 연도 매출은 약 683억 원, 영업이익은 약 204억 원입니다. 해외 매출 비중은 90%를 넘는다고 합니다. 회계연도는 확인하지 못했습니다(<a href=\"https://m.news.nate.com/view/20261210n29754\">매일경제</a>). 이 숫자가 맞다면 거론된 가격은 매출의 약 6배입니다.</p>\n<p>맥락이 있습니다. LG생건은 2026년 1월 토리든 인수 검토를 인정했다가, 5월 '제반 조건 이견'을 이유로 철회했습니다(<a href=\"https://www.ddaily.co.kr/page/view/2026051917303499390\">디지털데일리</a>). 8월에는 미국 에이본 지분 100%를 600만 달러에 매각하기로 하며 'K-뷰티·웰니스 집중'을 재편 방향으로 내걸었습니다(<a href=\"https://news.mtn.co.kr/news-detail/2026082417185329385\">MTN</a>). 이번 건은 인디 브랜드 M&A 두 번째 시도입니다. 대기업이 사려는 건 해외 매출이 이미 검증된 브랜드라는 신호로 읽힙니다.</p>\n<ul>\n<li>인디 브랜드라면 국가별·채널별 매출과 영업이익률을 바로 꺼낼 수 있게 정리해 두세요. 밸류에이션 협상은 이 자료에서 시작합니다.</li>\n</ul>\n\n<h2>3. 무신사 vs 올리브영, 입점 방해 공방</h2>\n<p>무신사가 올리브영에 뷰티 브랜드 입점 방해를 중단하라는 내용증명을 보냈습니다. 올리브영과 거래하며 판촉 제외나 진열 축소 같은 불이익을 걱정했다는 브랜드 증언을 확보했다는 입장입니다. 올리브영은 '자의적 정황에 의한 일방적 주장'이라고 반박했습니다(<a href=\"https://www.sentv.co.kr/article/view/sentv202612090283\">서울경제TV</a>).</p>\n<p>무신사는 방해가 2024년부터 이어졌고, 홍대점에서만 100개가 넘는 브랜드 입점이 무산됐다고 주장합니다. 무신사 측 주장이며 검증되지 않은 숫자입니다(<a href=\"https://www.getnews.co.kr/news/articleView.html?idxno=890317\">겟뉴스</a>).</p>\n<p>싸움의 대상은 외국인 관광객 매대입니다. 2026년 11월 무신사 뷰티 홍대점(9월 개점)과 성수점(11월 개점)에서 외국인 고객이 거래액의 60% 이상을 차지했습니다. 올리브영 매장 수는 1,367개입니다(2026년 상반기 기준)(<a href=\"https://www.sentv.co.kr/article/view/sentv202612090283\">서울경제TV</a>).</p>\n<p>선례도 있습니다. 공정위는 2023년 12월 올리브영이 납품업체에 행사 독점을 강요했다며 과징금 18억9600만 원과 시정명령을 내렸습니다. 이 중 판촉행사 관련 과징금 5억 원과 시정명령은 법원에서 취소됐고, 대법원이 확정했습니다(<a href=\"https://www.sentv.co.kr/article/view/sentv202612090283\">서울경제TV</a>). 같은 혐의라도 증빙에 따라 결론이 갈립니다.</p>\n<ul>\n<li>두 채널에 함께 입점한 브랜드라면 판촉 제외·진열 축소 통보를 구두로만 받지 마세요. 메일이나 문서로 남겨 두세요.</li>\n<li>틱톡샵이 2027년 3월 국내 출시된다는 중앙일보 보도도 있습니다. 원문과 일정은 확인하지 못했습니다. 2026년 7월까지는 연내 출시가 어렵다는 전망이 우세했습니다(<a href=\"https://www.mt.co.kr/article/2026070809412545001\">머니투데이</a>).</li>\n</ul>\n\n<h2>출처</h2>\n<ul>\n<li><a href=\"https://www.etoday.co.kr/news/view/2659160\">이투데이</a></li>\n<li><a href=\"https://www.medical-tribune.co.kr/news/articleView.html?idxno=216277\">메디칼트리뷴</a></li>\n<li><a href=\"https://www.dailypharm.com/user/news/343842\">데일리팜</a></li>\n<li><a href=\"https://m.news.nate.com/view/20261210n29754\">매일경제(네이트 뉴스)</a></li>\n<li><a href=\"https://www.ddaily.co.kr/page/view/2026051917303499390\">디지털데일리</a></li>\n<li><a href=\"https://news.mtn.co.kr/news-detail/2026082417185329385\">MTN</a></li>\n<li><a href=\"https://www.sentv.co.kr/article/view/sentv202612090283\">서울경제TV</a></li>\n<li><a href=\"https://www.getnews.co.kr/news/articleView.html?idxno=890317\">겟뉴스</a></li>\n<li><a href=\"https://www.mt.co.kr/article/2026070809412545001\">머니투데이</a></li>\n</ul>\n<p><small>자료 수집·정리에 AI 도구를 활용했습니다.</small></p>",
+  "threads_ko": "2027 화장품 수출 전망 190억 달러, +25.2%임 (진흥원, 12/10 발표)\n• 유럽 +36.6%, 북미 +35.4%. 내년 판은 서구 채널인 듯\n• LG생건이 퓨리토서울 4000억대 인수 추진한다는 매경 보도. 공시 전. 토리든 철회(5월) 이후 두 번째 시도\n• 무신사가 올영에 입점 방해 중단 내용증명 보냄. 무신사 홍대·성수점 외국인 거래액 60% 이상(11월)이라 결국 관광객 매대 싸움임\n체감상 CPNP·MoCRA 미리 끝낸 곳이 내년에 먼저 치고 나갈 듯\n다들 2027년 유럽·미국 비중 몇 %로 잡고 계세요?",
+  "title_en": "K-beauty exports seen at $19B in 2027, with Europe expected to grow fastest",
+  "excerpt_en": "Korea's health industry agency projects 2027 cosmetics exports of $19B (+25.2%), led by Europe (+36.6%) and North America (+35.4%). Separately, LG H&H is reported to be pursuing Purito Seoul at around KRW 400B, and Musinsa has accused Olive Young of blocking brands from its stores.",
+  "body_en_html": "<h2>1. Korea projects $19B in cosmetics exports for 2027, led by Europe and North America</h2>\n<p>The Korea Health Industry Development Institute released its outlook on December 10. It projects 2027 cosmetics exports at $19.0B, up 25.2%. That is the fastest growth of any bio-health category, and cosmetics would make up 49.1% of all bio-health exports (<a href=\"https://www.medical-tribune.co.kr/news/articleView.html?idxno=216277\">Medical Tribune</a>).</p>\n<p>Total bio-health exports are forecast at $38.8B in 2027 (+15.1%), up from an estimated $33.7B in 2026 (<a href=\"https://www.etoday.co.kr/news/view/2659160\">Etoday</a>). The momentum is already visible: cosmetics exports for January–September 2026 reached $11.13B, up 31.0% year on year, versus +19.4% for bio-health overall (<a href=\"https://www.dailypharm.com/user/news/343842\">Dailypharm</a>).</p>\n<p>The outlook names Europe (+36.6%) and North America (+35.4%) as the two growth markets for 2027 (<a href=\"https://www.medical-tribune.co.kr/news/articleView.html?idxno=216277\">Medical Tribune</a>).</p>\n<ul>\n<li>For buyers: Korean suppliers will be competing for Western shelf space in 2027. Lock in allocations, MOQs and pricing for hero SKUs before the Q1 planning rush.</li>\n<li>Before you sign, confirm each SKU's CPNP notification (EU) or MoCRA registration and listing (US).</li>\n</ul>\n\n<h2>2. LG H&H reportedly in talks to buy Purito Seoul for about KRW 400B</h2>\n<p>Maeil Business Newspaper reports, as an exclusive, that LG H&H is pursuing a 100% stake in Hi Nature, owner of vegan skincare brand Purito Seoul, at around KRW 400B. Neither company has filed a disclosure or confirmed the deal (<a href=\"https://m.news.nate.com/view/20261210n29754\">Maeil Business via Nate</a>).</p>\n<p>According to the same report, Purito's prior-year revenue was about KRW 68.3B and operating profit about KRW 20.4B, with more than 90% of sales from overseas. The fiscal year could not be confirmed. If those figures hold, the reported price is roughly 6x revenue.</p>\n<p>This would be LG H&H's second attempt at an indie brand. It confirmed talks with Torriden in January 2026, then walked away in May over disagreements on terms (<a href=\"https://www.ddaily.co.kr/page/view/2026051917303499390\">Digital Daily</a>). In August it agreed to sell 100% of Avon US for $6M and said it would focus on K-beauty and wellness (<a href=\"https://news.mtn.co.kr/news-detail/2026082417185329385\">MTN</a>).</p>\n<ul>\n<li>For distributors: if you carry an indie brand that could be acquired, review the change-of-control and exclusivity clauses in your contract now.</li>\n</ul>\n\n<h2>3. Musinsa vs. Olive Young: a fight over tourist shelf space in Seoul</h2>\n<p>Musinsa sent Olive Young a formal legal notice demanding that it stop obstructing beauty brands from entering Musinsa stores. Musinsa says it has testimony from brands that feared losing promotions or shelf space at Olive Young. Olive Young called this a one-sided claim (<a href=\"https://www.sentv.co.kr/article/view/sentv202612090283\">Seoul Economic TV</a>).</p>\n<p>Musinsa also alleges that more than 100 brands failed to enter its Hongdae store as a result since 2024. That is Musinsa's claim and has not been verified (<a href=\"https://www.getnews.co.kr/news/articleView.html?idxno=890317\">Getnews</a>).</p>\n<p>The prize is tourist spending. In November 2026, foreign shoppers made up more than 60% of sales at Musinsa Beauty's Hongdae store (opened in September) and Seongsu store (opened in November). Olive Young operated 1,367 stores as of H1 2026. Korea's Fair Trade Commission fined Olive Young KRW 1.896B in December 2023 over forced exclusive promotions; a court later cancelled KRW 500M of that fine and the related order, and the Supreme Court upheld that ruling (<a href=\"https://www.sentv.co.kr/article/view/sentv202612090283\">Seoul Economic TV</a>).</p>\n<ul>\n<li>For buyers: tourist-heavy Seoul stores now work as test markets. Use their sell-out data on new brands as an early signal before you list them.</li>\n<li>JoongAng Ilbo reportedly says TikTok Shop will launch in Korea in March 2027. We could not access the original article, and as of July 2026 most observers expected no launch in 2026 (<a href=\"https://www.mt.co.kr/article/2026070809412545001\">Money Today</a>).</li>\n</ul>\n\n<h2>Sources</h2>\n<ul>\n<li><a href=\"https://www.etoday.co.kr/news/view/2659160\">Etoday</a></li>\n<li><a href=\"https://www.medical-tribune.co.kr/news/articleView.html?idxno=216277\">Medical Tribune</a></li>\n<li><a href=\"https://www.dailypharm.com/user/news/343842\">Dailypharm</a></li>\n<li><a href=\"https://m.news.nate.com/view/20261210n29754\">Maeil Business (via Nate)</a></li>\n<li><a href=\"https://www.ddaily.co.kr/page/view/2026051917303499390\">Digital Daily</a></li>\n<li><a href=\"https://news.mtn.co.kr/news-detail/2026082417185329385\">MTN</a></li>\n<li><a href=\"https://www.sentv.co.kr/article/view/sentv202612090283\">Seoul Economic TV</a></li>\n<li><a href=\"https://www.getnews.co.kr/news/articleView.html?idxno=890317\">Getnews</a></li>\n<li><a href=\"https://www.mt.co.kr/article/2026070809412545001\">Money Today</a></li>\n</ul>\n<p><small>Research compiled with AI tools.</small></p>",
+  "linkedin_en": "Korea expects K-beauty exports to hit $19B in 2027. The bigger story is where that growth comes from.\n\nOn December 10, the Korea Health Industry Development Institute projected 2027 cosmetics exports at $19.0B, up 25.2%. Cosmetics would then be 49.1% of all Korean bio-health exports. Europe (+36.6%) and North America (+35.4%) are expected to grow fastest. This year backs it up: January–September 2026 exports were $11.13B, up 31.0%.\n\nWhat it means for buyers: Korean brands will push more allocation, marketing budget and compliance work toward Western markets. If you source hero SKUs, set your 2027 volumes and MOQs early, and check each SKU's CPNP and MoCRA status before you commit.\n\nTwo more from today:\n• Maeil Business reports LG H&H is pursuing Purito Seoul, reportedly 90%+ overseas sales, at around KRW 400B. Not confirmed.\n• Musinsa has formally accused Olive Young of blocking brands from its stores. Foreign shoppers made up 60%+ of sales at Musinsa's two Seoul beauty stores in November.\n\nBuyers sourcing K-beauty: are you raising your 2027 Korean allocation, or waiting to see which brands get bought?",
+  "tags": [
+   "K뷰티",
+   "화장품수출",
+   "한국보건산업진흥원",
+   "LG생활건강",
+   "퓨리토서울",
+   "무신사",
+   "올리브영",
+   "M&A",
+   "K-beauty exports"
+  ],
+  "cards_ko": {
+   "cover": {
+    "badge": "데일리 브리프",
+    "hero_number": "+25.2%",
+    "hero_label": "2027년 화장품 수출 전망",
+    "headline": "190억 달러 전망\n성장은 어디서 나오나?",
+    "sub": "유럽 +36.6%·북미 +35.4%, 퓨리토 M&A, 무신사 vs 올영"
+   },
+   "slides": [
+    {
+     "category": "수출·통계",
+     "headline": "2027 화장품 수출 190억 달러 전망",
+     "stat": "+25.2%",
+     "stat_label": "2027년 수출 증가율 전망",
+     "what": "진흥원 12/10 전망. 바이오헬스 수출의 49.1%가 화장품",
+     "why": "성장 견인은 유럽 +36.6%, 북미 +35.4%(2027년 전망)",
+     "action": "CPNP·MoCRA 등록 일정부터 2027 계획에 반영",
+     "source": "메디칼트리뷴, 이투데이, 데일리팜",
+     "visual_type": "none",
+     "visual_url": "",
+     "visual_credit": ""
+    },
+    {
+     "category": "M&A·투자",
+     "headline": "LG생건, 퓨리토 4000억 인수설",
+     "stat": "4000억 원",
+     "stat_label": "보도된 거래가(지분 100%)",
+     "what": "매경 단독 보도. 하이네이처 지분 100% 인수 추진, 공시 전",
+     "why": "토리든 철회(5월) 후 두 번째 시도. 보도상 해외 비중 90%↑",
+     "action": "국가별·채널별 매출과 영업이익률 자료 미리 정리",
+     "source": "매일경제, 디지털데일리",
+     "visual_type": "none",
+     "visual_url": "",
+     "visual_credit": ""
+    },
+    {
+     "category": "채널·플랫폼",
+     "headline": "무신사 vs 올리브영, 입점 공방",
+     "stat": "60% 이상",
+     "stat_label": "외국인 거래액 비중(11월)",
+     "what": "무신사, 입점 방해 중단 요구 내용증명. 올영은 반박",
+     "why": "홍대·성수점 외국인 거래액 60%↑. 결국 관광객 매대 싸움",
+     "action": "판촉 제외·진열 축소 통보는 메일·문서로 기록",
+     "source": "서울경제TV, 겟뉴스",
+     "visual_type": "none",
+     "visual_url": "",
+     "visual_credit": ""
+    }
+   ]
+  },
+  "cards_en": {
+   "cover": {
+    "badge": "Daily brief",
+    "hero_number": "$19B",
+    "hero_label": "2027 export outlook",
+    "headline": "$19B by 2027.\nWho gets the shelf?",
+    "sub": "EU +36.6%, Purito bid, Seoul shelf fight"
+   },
+   "slides": [
+    {
+     "category": "Export data",
+     "headline": "2027 cosmetics exports seen at $19B",
+     "stat": "+25.2%",
+     "stat_label": "2027 growth outlook",
+     "what": "The state agency's Dec 10 forecast puts cosmetics at 49.1% of Korea's bio-health exports.",
+     "why": "Europe (+36.6%) and North America (+35.4%) are expected to grow fastest in 2027.",
+     "action": "Lock in 2027 hero-SKU allocations and MOQs with suppliers early.",
+     "source": "Medical Tribune, Etoday, Dailypharm",
+     "visual_type": "none",
+     "visual_url": "",
+     "visual_credit": ""
+    },
+    {
+     "category": "Deals",
+     "headline": "LG H&H reportedly eyes Purito at KRW 400B",
+     "stat": "KRW 400B",
+     "stat_label": "Reported price, 100%",
+     "what": "Maeil Business says LG H&H is pursuing 100% of Purito's owner. Not yet confirmed.",
+     "why": "LG's second indie deal attempt after Torriden talks ended in May 2026.",
+     "action": "Distributors: review change-of-control and exclusivity clauses now.",
+     "source": "Maeil Business, Digital Daily",
+     "visual_type": "none",
+     "visual_url": "",
+     "visual_credit": ""
+    },
+    {
+     "category": "Channels",
+     "headline": "Musinsa vs Olive Young: tourist shelf fight",
+     "stat": "60%+",
+     "stat_label": "Foreign sales, Nov",
+     "what": "Musinsa sent Olive Young a legal notice alleging it blocks brands. Olive Young denies it.",
+     "why": "Foreigners made up 60%+ of sales at Musinsa's two Seoul beauty stores in Nov 2026.",
+     "action": "Use sell-out data from Seoul tourist stores to screen new brands.",
+     "source": "Seoul Economic TV, Getnews",
+     "visual_type": "none",
+     "visual_url": "",
+     "visual_credit": ""
+    }
+   ]
+  },
+  "instagram_caption_ko": "2027년 화장품 수출 전망 190억 달러, +25.2%입니다.\n\n1️⃣ 화장품 수출 190억 달러 전망 (2027년)\n- 진흥원 12/10 발표. 바이오헬스 수출의 49.1%가 화장품\n- 성장 견인은 유럽 +36.6%, 북미 +35.4%\n- CPNP·MoCRA 등록 일정부터 내년 계획에 반영\n\n2️⃣ LG생건, 퓨리토서울 4000억 원대 인수 추진 보도\n- 매경 단독. 하이네이처 지분 100%, 공시 전\n- 토리든 철회(5월) 후 두 번째 인디 M&A 시도\n- 국가별 매출·영업이익률 자료가 협상의 출발점\n\n3️⃣ 무신사 vs 올리브영, 입점 방해 공방\n- 무신사 내용증명 발송. 올리브영은 '일방적 주장'이라며 반박\n- 무신사 뷰티 홍대·성수점 외국인 거래액 60% 이상(11월)\n- 판촉 제외·진열 축소 통보는 반드시 문서로 남기기\n\n내년 수출 계획 회의 전에 저장해두세요.\n🔗 원문·출처는 프로필 링크\n출처: 메디칼트리뷴, 이투데이, 데일리팜, 매일경제, 디지털데일리, 서울경제TV\n#K뷰티 #화장품수출 #뷰티마케팅 #뷰티업계 #퓨리토 #올리브영 #무신사뷰티 #뷰티M&A"
+ },
+ "published": {
+  "cards_ko": [
+   "docs/cards/2026-12-10/ko-01.jpg",
+   "docs/cards/2026-12-10/ko-02.jpg",
+   "docs/cards/2026-12-10/ko-03.jpg",
+   "docs/cards/2026-12-10/ko-04.jpg",
+   "docs/cards/2026-12-10/ko-05.jpg"
+  ],
+  "cards_en": [
+   "docs/cards/2026-12-10/en-01.jpg",
+   "docs/cards/2026-12-10/en-02.jpg",
+   "docs/cards/2026-12-10/en-03.jpg",
+   "docs/cards/2026-12-10/en-04.jpg",
+   "docs/cards/2026-12-10/en-05.jpg"
+  ],
+  "site_ko": "https://kbeautyradarofficial.github.io/kbeauty-radar/ko/2026/12/10/brief/",
+  "site_en": "https://kbeautyradarofficial.github.io/kbeauty-radar/en/2026/12/10/brief/"
+ }
+}
