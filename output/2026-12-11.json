@@ -547,5 +547,9 @@
   ],
   "site_ko": "https://kbeautyradarofficial.github.io/kbeauty-radar/ko/2026/12/11/brief/",
   "site_en": "https://kbeautyradarofficial.github.io/kbeauty-radar/en/2026/12/11/brief/"
+ },
+ "social": {
+  "instagram_error": "deferred: daily limit 2",
+  "threads": "18143056780724273"
  }
 }
