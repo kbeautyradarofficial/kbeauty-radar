@@ -213,3 +213,6 @@
 {"ts": "2026-12-19T01:05:18", "purpose": "research", "path": "api", "cost_usd": 0.544, "run_total_usd": 0.544, "input": 20, "cache_read": 229126, "cache_write": 42558, "output": 5777, "tools": 17}
 {"ts": "2026-12-19T01:07:25", "purpose": "write", "path": "api", "cost_usd": 0.344, "run_total_usd": 0.888, "input": 4, "cache_read": 0, "cache_write": 9045, "output": 14940, "tools": 0}
 {"ts": "2026-12-19T01:09:09", "purpose": "review", "path": "api", "cost_usd": 0.391, "run_total_usd": 1.279, "input": 4, "cache_read": 0, "cache_write": 20558, "output": 14386, "tools": 0}
+{"ts": "2026-12-20T00:35:22", "purpose": "research", "path": "api", "cost_usd": 0.658, "run_total_usd": 0.658, "input": 18, "cache_read": 250014, "cache_write": 51819, "output": 8936, "tools": 17}
+{"ts": "2026-12-20T00:37:59", "purpose": "write", "path": "api", "cost_usd": 0.442, "run_total_usd": 1.1, "input": 4, "cache_read": 0, "cache_write": 12251, "output": 19056, "tools": 0}
+{"ts": "2026-12-20T00:39:41", "purpose": "review", "path": "api", "cost_usd": 0.406, "run_total_usd": 1.506, "input": 4, "cache_read": 0, "cache_write": 24248, "output": 14219, "tools": 0}
